@@ -53,6 +53,12 @@
       "app.html"
     ]
   },
+  "hz.study.sub": {
+    "en": "Opens StudyWatch on your Mac, on this topic",
+    "pages": [
+      "horaire.html"
+    ]
+  },
   "mm.copyCode": {
     "en": "Copy code",
     "pages": [
@@ -284,12 +290,14 @@
       "download.html",
       "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
       "privacy.html",
       "security.html",
       "studywatch.html",
       "support.html",
-      "terms.html"
+      "terms.html",
+      "vault.html"
     ]
   },
   "nav.account": {
@@ -301,6 +309,7 @@
       "download.html",
       "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
       "privacy.html",
       "security.html",
@@ -313,9 +322,20 @@
   "nav.aim": {
     "en": "Aim Trainer",
     "pages": [
+      "about.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
+      "generator.html",
+      "horaire.html",
       "index.html",
+      "privacy.html",
+      "security.html",
       "studywatch.html",
-      "support.html"
+      "support.html",
+      "terms.html",
+      "vault.html"
     ]
   },
   "nav.blog": {
@@ -325,11 +345,14 @@
       "breach.html",
       "changelog.html",
       "download.html",
+      "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
       "privacy.html",
       "security.html",
       "studywatch.html",
+      "support.html",
       "terms.html",
       "vault.html"
     ]
@@ -337,15 +360,9 @@
   "nav.breach": {
     "en": "Breach check",
     "pages": [
-      "about.html",
-      "breach.html",
-      "changelog.html",
       "generator.html",
       "index.html",
-      "privacy.html",
-      "security.html",
       "studywatch.html",
-      "terms.html",
       "vault.html"
     ]
   },
@@ -395,12 +412,15 @@
       "app.html",
       "breach.html",
       "changelog.html",
+      "download.html",
       "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
       "privacy.html",
       "security.html",
       "studywatch.html",
+      "support.html",
       "terms.html",
       "valorant.html",
       "vault.html"
@@ -413,11 +433,15 @@
       "about.html",
       "breach.html",
       "changelog.html",
+      "download.html",
+      "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
       "privacy.html",
       "security.html",
       "studywatch.html",
+      "support.html",
       "terms.html",
       "vault.html"
     ]
@@ -425,48 +449,24 @@
   "nav.generator": {
     "en": "Generator",
     "pages": [
-      "about.html",
-      "breach.html",
-      "changelog.html",
-      "generator.html",
       "index.html",
-      "privacy.html",
-      "security.html",
       "studywatch.html",
-      "terms.html",
       "vault.html"
     ]
   },
   "nav.home": {
     "en": "Products",
     "pages": [
-      "about.html",
-      "breach.html",
-      "changelog.html",
-      "generator.html",
-      "horaire.html",
-      "privacy.html",
-      "security.html",
-      "terms.html",
-      "vault.html"
+      "horaire.html"
     ]
   },
   "nav.openVault": {
     "en": "Open app",
     "pages": [
-      "about.html",
       "breach.html",
-      "changelog.html",
-      "download.html",
-      "extension.html",
       "generator.html",
-      "privacy.html",
-      "security.html",
-      "support.html",
-      "terms.html",
       "vault.html"
-    ],
-    "conflict": true
+    ]
   },
   "nav.privacy": {
     "en": "Privacy",
@@ -576,11 +576,20 @@
   "nav.vault": {
     "en": "Vault",
     "pages": [
+      "about.html",
+      "breach.html",
+      "changelog.html",
       "download.html",
       "extension.html",
+      "generator.html",
+      "horaire.html",
       "index.html",
+      "privacy.html",
+      "security.html",
       "studywatch.html",
-      "support.html"
+      "support.html",
+      "terms.html",
+      "vault.html"
     ]
   },
   "rk.backToMaster": {
@@ -7955,9 +7964,19 @@
     "en": "Horaire CVM",
     "pages": [
       "about.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
+      "generator.html",
+      "horaire.html",
       "index.html",
+      "privacy.html",
+      "security.html",
       "studywatch.html",
-      "support.html"
+      "support.html",
+      "terms.html",
+      "vault.html"
     ]
   },
   "t.fe4a8495": {
