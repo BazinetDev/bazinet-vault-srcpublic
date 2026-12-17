@@ -1,163 +1,169 @@
-<!DOCTYPE html>
-<html lang="fr-CA">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>StudyWatch — reste concentré pendant tes études | Bazinet</title>
-  <meta name="description" content="StudyWatch pour Mac ferme les distractions pendant que tu étudies : jeux, réseaux sociaux, recherches hors sujet, agents de code IA. Mode examen, pauses méritées, horaire d'étude. Gratuit."/>
-  <link rel="icon" href="/favicon.svg"/>
+  <title>StudyWatch — the best app for studying, for Mac | Bazinet</title>
+  <meta name="description" content="StudyWatch for Mac closes games, social media and off-topic searches during study, gives you a real break every hour and locks everything for exams. Free."/>
   <link rel="canonical" href="https://bazinet.net/studywatch"/>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:site_name" content="Bazinet"/>
-  <meta property="og:title" content="StudyWatch pour Mac"/>
-  <meta property="og:description" content="Ferme les distractions pendant l'étude. Mode examen, pauses méritées, horaire d'étude. Gratuit."/>
+  <meta property="og:title" content="StudyWatch — the best app for studying"/>
+  <meta property="og:description" content="Distractions close during study, breaks are earned, exam mode locks everything. Free for Mac."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://bazinet.net/studywatch"/>
   <meta property="og:image" content="https://bazinet.net/hotlink-ok/bazinet-share.png"/>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://bazinet.net/studywatch#app","name":"StudyWatch","url":"https://bazinet.net/studywatch","applicationCategory":"EducationalApplication","operatingSystem":"macOS 14 or later","inLanguage":["fr-CA","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},"publisher":{"@id":"https://bazinet.net/#organization"},"description":"A Mac app that closes distractions while you study."}</script>
-  <link rel="stylesheet" href="/studywatch.css"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://bazinet.net/studywatch#app","name":"StudyWatch","url":"https://bazinet.net/studywatch","applicationCategory":"EducationalApplication","operatingSystem":"macOS 14 or later","inLanguage":["en","fr-CA"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},"publisher":{"@id":"https://bazinet.net/#organization"},"description":"A Mac app that closes distractions during study."}</script>
   <script src="/i18n-strings.js"></script>
   <script src="/i18n.js"></script>
+  <script src="/theme.js"></script>
+  <script src="/visits.js" defer="defer"></script>
+  <script src="/notice.js"></script>
+  <script src="/console-warn.js" defer="defer"></script>
+  <link rel="stylesheet" href="/styles.css"/>
+  <link rel="stylesheet" href="/home.css"/>
+  <link rel="stylesheet" href="/studywatch.css"/>
 </head>
-<body>
-  <header class="top"><div class="wrap">
-    <a class="brand" href="/"><img src="/favicon.svg" alt=""/>Bazinet <span>StudyWatch</span></a>
-    <nav>
-      <a class="hide" href="/support" data-i18n="nav.support">Support</a>
-      <a href="/account" data-i18n="nav.account">Account</a>
-      <button class="lang-toggle" type="button" data-lang-toggle>FR</button>
+<body class="home-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="topbar-brand" aria-label="Bazinet">
+        <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8aa2ff"/><stop offset="1" stop-color="#4f6bf0"/></linearGradient></defs><path d="M24 3 6 10v12c0 11 7.7 18.6 18 23 10.3-4.4 18-12 18-23V10L24 3Z" fill="url(#tg)"/><path d="M24 15 31 23 24 31 17 23Z" fill="#0f1320"/><path d="M24 15 31 23 24 23Z" fill="#0f1320" opacity=".5"/></svg>
+        <span class="brand-text">Bazinet</span><span class="sub">StudyWatch</span>
+      </a>
+      <nav class="topbar-nav">
+        <a href="/horaire" class="nav-hide" data-i18n="t.fe3af23b">Horaire CVM</a>
+        <a href="/vault" class="nav-hide" data-i18n="nav.vault">Vault</a>
+        <a href="/valorant" class="nav-hide" data-i18n="nav.aim">Aim Trainer</a>
+        <a href="/about" class="nav-hide" data-i18n="nav.about">About</a>
+        <a href="/blog/" class="nav-hide" data-blog data-i18n="nav.blog">Blog</a>
+        <a href="/support" class="nav-help" data-i18n-attr="aria-label:nav.support,title:nav.support" aria-label="Support" title="Support"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17h.01"/></svg><span data-i18n="nav.support">Support</span></a>
+        <button class="lang-toggle" type="button" data-lang-toggle>FR</button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.3 6.3 0 0 0 10.5 10.5Z"/></svg>
+        </button>
+        <a href="/download" class="nav-hide" data-i18n="nav.download">Download</a>
+        <a href="/extension" class="nav-hide" data-i18n="nav.extension">Extension</a>
+        <a href="/account" class="topbar-cta" data-i18n="nav.account">Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sw-page">
+    <article class="sw-sheet">
+      <header class="sw-head">
+        <span><span data-i18n="sw.name">Name:</span> <b><span data-i18n="sw.you">you</span></b></span>
+        <span><span data-i18n="sw.course">Course:</span> <b><span data-i18n="sw.any">any of them</span></b></span>
+        <span><span data-i18n="sw.length">Length:</span> <b><span data-i18n="sw.upto">up to 12 h</span></b></span>
+      </header>
+
+      <div class="sw-title">
+        <h1><span data-i18n="sw.h1a">StudyWatch,</span><br><mark><span data-i18n="sw.h1b">the best app for studying.</span></mark></h1>
+        <span class="sw-grade" aria-hidden="true">A+</span>
+      </div>
+      <p class="sw-lead" data-i18n="sw.lead">Games, social media and off-topic searches close during study. Every hour earns you a real break. For exams, everything locks until the end.</p>
+      <div class="sw-go">
+        <a class="sw-btn" href="/studywatch/download"><span data-i18n="sw.dl">Download for Mac</span></a>
+        <a class="sw-lnk" href="/support#a=studywatch-install"><span data-i18n="sw.how">How to install it</span></a>
+      </div>
+      <p class="sw-fine" data-i18n="sw.fine">Free · macOS 14 or later, Apple silicon</p>
+
+        <section class="sw-q is-r">
+          <div class="sw-qt">
+            <span class="sw-n" data-i18n="sw.q1.n">Question 1</span>
+            <h2 data-i18n="sw.q1.h">Why can’t you study?</h2>
+            <p><span data-i18n="sw.q1.p">A game tab, a search about the grad party, one more video. Over 900 sites and game apps are known ahead of time, and any page or search is judged by what it says.</span> <strong class="sw-ans"><span data-i18n="sw.q1.a">Answer: it all closes during study.</span></strong></p>
+          </div>
+          <div class="sw-clips">
+            <figure class="sw-clip t1"><img data-i18n-attr="alt:sw.a.blocks" alt="Recent blocks: poki.com, a search for best games 2026, Steam, instagram.com and youtube.com, each with a button to allow it for school." class="h-light" src="/img/studywatch/sw-blocks-light.jpg" width="1200" height="350" loading="lazy"><img data-i18n-attr="alt:sw.a.blocks" alt="Recent blocks: poki.com, a search for best games 2026, Steam, instagram.com and youtube.com, each with a button to allow it for school." class="h-dark" src="/img/studywatch/sw-blocks-dark.jpg" width="1200" height="350" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="sw-q is-l">
+          <div class="sw-qt">
+            <span class="sw-n" data-i18n="sw.q2.n">Question 2</span>
+            <h2 data-i18n="sw.q2.h">And if it was for a course?</h2>
+            <p><span data-i18n="sw.q2.p">Course sites like LÉA, Khan Academy and Alloprof stay open. Something closed by mistake? One click on “It’s for school” and it never closes again. You choose what counts as a distraction, by category.</span> <strong class="sw-ans"><span data-i18n="sw.q2.a">Answer: your courses stay open.</span></strong></p>
+          </div>
+          <div class="sw-clips">
+            <figure class="sw-clip t2"><img data-i18n-attr="alt:sw.a.cats" alt="Blocking categories: games, social media, video and streaming switched on, music switched off." class="h-light" src="/img/studywatch/sw-cats-light.jpg" width="1200" height="495" loading="lazy"><img data-i18n-attr="alt:sw.a.cats" alt="Blocking categories: games, social media, video and streaming switched on, music switched off." class="h-dark" src="/img/studywatch/sw-cats-dark.jpg" width="1200" height="495" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="sw-q is-r">
+          <div class="sw-qt">
+            <span class="sw-n" data-i18n="sw.q3.n">Question 3</span>
+            <h2 data-i18n="sw.q3.h">What about breaks?</h2>
+            <p><span data-i18n="sw.q3.p">Every hour of study gives you fifteen minutes where everything unlocks. Going to eat? The meal pause stops the clock without turning anything back on.</span> <strong class="sw-ans"><span data-i18n="sw.q3.a">Answer: they’re earned.</span></strong></p>
+          </div>
+          <div class="sw-clips">
+            <figure class="sw-clip t3"><img data-i18n-attr="alt:sw.a.ring" alt="Study in progress: 42 minutes until a 15-minute break, with buttons for a meal pause and to end studying." class="h-light" src="/img/studywatch/sw-ring-light.jpg" width="1200" height="346" loading="lazy"><img data-i18n-attr="alt:sw.a.ring" alt="Study in progress: 42 minutes until a 15-minute break, with buttons for a meal pause and to end studying." class="h-dark" src="/img/studywatch/sw-ring-dark.jpg" width="1200" height="346" loading="lazy"></figure><figure class="sw-clip t4 is-small"><img data-i18n-attr="alt:sw.a.pauses" alt="Break settings: 15 minutes of break after each hour of study." class="h-light" src="/img/studywatch/sw-pauses-light.jpg" width="1200" height="265" loading="lazy"><img data-i18n-attr="alt:sw.a.pauses" alt="Break settings: 15 minutes of break after each hour of study." class="h-dark" src="/img/studywatch/sw-pauses-dark.jpg" width="1200" height="265" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="sw-q is-l">
+          <div class="sw-qt">
+            <span class="sw-n" data-i18n="sw.q4.n">Question 4</span>
+            <h2 data-i18n="sw.q4.h">How much did you really study?</h2>
+            <p><span data-i18n="sw.q4.p">Your focused time, the minutes you drifted, a daily goal and a streak. The week shows which apps and sites helped, and which didn’t.</span> <strong class="sw-ans"><span data-i18n="sw.q4.a">Answer: down to the minute.</span></strong></p>
+          </div>
+          <div class="sw-clips">
+            <figure class="sw-clip t5"><img data-i18n-attr="alt:sw.a.stats" alt="Today: 2 h 14 focused, 6 minutes off topic, 7 blocks, and a 3-hour daily goal on a 4-day streak." class="h-light" src="/img/studywatch/sw-stats-light.jpg" width="1200" height="302" loading="lazy"><img data-i18n-attr="alt:sw.a.stats" alt="Today: 2 h 14 focused, 6 minutes off topic, 7 blocks, and a 3-hour daily goal on a 4-day streak." class="h-dark" src="/img/studywatch/sw-stats-dark.jpg" width="1200" height="302" loading="lazy"></figure><figure class="sw-clip t6 is-small"><img data-i18n-attr="alt:sw.a.day" alt="Your day from 9 h to 16 h: focused stretches in green, off-topic moments in red." class="h-light" src="/img/studywatch/sw-day-light.jpg" width="1200" height="225" loading="lazy"><img data-i18n-attr="alt:sw.a.day" alt="Your day from 9 h to 16 h: focused stretches in green, off-topic moments in red." class="h-dark" src="/img/studywatch/sw-day-dark.jpg" width="1200" height="225" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="sw-q is-r">
+          <div class="sw-qt">
+            <span class="sw-n" data-i18n="sw.q5.n">Question 5</span>
+            <h2 data-i18n="sw.q5.h">And the night before the exam?</h2>
+            <p><span data-i18n="sw.q5.p">Exam mode locks everything from 30 minutes to 12 hours. No quitting, no breaks, no changing settings before the time you chose.</span> <strong class="sw-ans"><span data-i18n="sw.q5.a">Answer: only your six-digit code stops it.</span></strong></p>
+          </div>
+          <div class="sw-clips">
+            <figure class="sw-clip t7"><img data-i18n-attr="alt:sw.a.lock" alt="Exam mode until 18 h 30, with a field for the recovery code." class="h-light" src="/img/studywatch/sw-lock-light.jpg" width="1200" height="241" loading="lazy"><img data-i18n-attr="alt:sw.a.lock" alt="Exam mode until 18 h 30, with a field for the recovery code." class="h-dark" src="/img/studywatch/sw-lock-dark.jpg" width="1200" height="241" loading="lazy"></figure>
+          </div>
+        </section>
+
+        <section class="sw-bonus">
+          <span class="sw-n" data-i18n="sw.b.n">Bonus</span>
+          <ul>
+            <li><span data-i18n="sw.b1">Spotify is never blocked. Your music stays.</span></li>
+            <li><span data-i18n="sw.b2">Screen text is read on your Mac, then forgotten. Never kept, never sent.</span></li>
+            <li><span data-i18n="sw.b3">Sign in with your Bazinet account to keep your streak and settings everywhere.</span></li>
+            <li><span data-i18n="sw.b4">Updates install themselves, checked against Bazinet’s signature.</span></li>
+          </ul>
+        </section>
+
+      <footer class="sw-hand">
+        <p class="sw-endh" data-i18n="sw.end">Hand in your copy: your next study session starts now.</p>
+        <div class="sw-go">
+          <a class="sw-btn" href="/studywatch/download"><span data-i18n="sw.dl">Download for Mac</span></a>
+          <a class="sw-lnk" href="/support#a=studywatch-install"><span data-i18n="sw.help">Help with StudyWatch</span></a>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="foot-links">
+      <a href="/horaire" data-i18n="t.fe3af23b">Horaire CVM</a><span>·</span>
+      <a href="/vault" data-i18n="nav.vault">Vault</a><span>·</span>
+      <a href="/valorant" data-i18n="nav.aim">Aim Trainer</a><span>·</span>
+      <a href="/studywatch">StudyWatch</a><span>·</span>
+      <a href="/generator" data-i18n="nav.generator">Generator</a><span>·</span>
+      <a href="/breach" data-i18n="nav.breach">Breach check</a><span>·</span>
+      <a href="/blog/" data-blog data-i18n="nav.blog">Blog</a><span data-blog>·</span>
+      <a href="/about" data-i18n="nav.about">About</a><span>·</span>
+      <a href="/extension" data-i18n="nav.extension">Extension</a><span>·</span>
+      <a href="/terms" data-i18n="nav.terms">Terms</a><span>·</span>
+      <a href="/privacy" data-i18n="nav.privacy">Privacy</a><span>·</span>
+      <a href="/changelog" data-i18n="nav.changelog">What’s new</a><span>·</span>
+      <a href="/security" data-i18n="nav.security">Security</a><span>·</span>
+      <a href="https://status.bazinet.net/" data-i18n="nav.status">Status</a><span>·</span>
+      <a href="/support" data-i18n="nav.support">Support</a><span>·</span>
+      <a href="mailto:support@bazinet.net" data-i18n="nav.contact">Contact</a>
     </nav>
-  </div></header>
-  <main class="hidden" data-legal="fr" lang="fr-CA">
-    <div class="wrap hero">
-      <div>
-        <div class="eyebrow">StudyWatch pour Mac</div>
-        <h1>Étudie. StudyWatch s'occupe des distractions.</h1>
-        <p class="lead">Il ferme les jeux, les réseaux sociaux et les recherches hors sujet pendant que tu étudies, arrête les agents de code IA et te donne une vraie pause après chaque heure. Pour les examens, verrouille-le jusqu'à la fin.</p>
-        <div class="cta">
-          <a class="btn btn-main" href="/studywatch/download">Télécharger pour Mac</a>
-          <a class="btn btn-soft" href="#installer">Comment l'installer</a>
-        </div>
-        <p class="meta">Gratuit · macOS 14 ou plus récent, Mac avec puce Apple · Connexion avec ton compte Bazinet (facultative)</p>
-      </div>
-      <div class="shot" aria-hidden="true">
-        <div class="ring">42 min</div>
-        <div class="muted">avant ta pause de 15 min · objectif 2 h · 4 jours de suite</div>
-        <div class="row"><span class="dot red"></span>poki.com fermé · Jeux vidéo</div>
-        <div class="row"><span class="dot red"></span>Recherche « best games » · fermée</div>
-        <div class="row"><span class="dot amber"></span>Agent de code IA arrêté · le clavardage IA reste permis</div>
-        <div class="row"><span class="dot"></span>Khan Academy · Études</div>
-      </div>
-    </div>
-    <section class="block" id="fonctions"><div class="wrap">
-      <h2>Tout ce qu'il faut pour une vraie session d'étude</h2>
-      <p class="sub">StudyWatch regarde l'application et la page devant toi toutes les deux secondes et agit seulement quand il le faut.</p>
-      <div class="grid">
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg><h3>Distractions fermées</h3><p>Plus de 900 sites connus (jeux, réseaux sociaux, streaming, paris, magasinage) et les applications de jeu sont fermés pendant l'étude, en plus de ta propre liste.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3>Recherches et pages jugées</h3><p>« games », « jeux en ligne », les potins de vedettes : StudyWatch lit la recherche, le titre et, au besoin, le texte des sites inconnus. Les cours restent ouverts.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg><h3>Agents de code IA bloqués</h3><p>Les agents de code IA sont arrêtés pendant l'étude, partout : Terminal, éditeurs, applications. Le clavardage avec une IA reste permis tant que la conversation porte sur tes études.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Conversations surveillées</h3><p>Une conversation avec une IA qui dérive hors sujet reçoit un rappel, puis une nouvelle conversation s'ouvre.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Mode examen</h3><p>Verrouille StudyWatch de 30 min à 12 h. Impossible de quitter ou de changer les réglages. Seul le code de récupération, imprimé ou affiché une fois, l'arrête avant.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></svg><h3>Pauses méritées</h3><p>Après chaque heure d'étude, une pause où tout se débloque. La pause repas arrête le compteur sans rien débloquer.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h3>Horaire d'étude</h3><p>StudyWatch commence et termine l'étude tout seul aux heures que tu choisis, jour par jour.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg><h3>Objectif et série</h3><p>Un objectif de temps concentré par jour, ta série de jours réussis et l'historique de la semaine.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><h3>La musique reste</h3><p>Spotify n'est jamais bloqué. Étudie avec ta musique.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><h3>Privé par défaut</h3><p>Ce que StudyWatch voit reste sur ton Mac. Le texte de l'écran est lu puis oublié, jamais gardé ni envoyé.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg><h3>Mises à jour signées</h3><p>StudyWatch se met à jour tout seul. Chaque version est signée par Bazinet et vérifiée avant d'être installée.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><h3>Il se répare</h3><p>S'il plante ou ne répond plus, il redémarre tout seul, passe en mode sans échec au besoin et peut envoyer un rapport au support.</p></div>
-      </div>
-    </div></section>
-    <section class="block" id="installer"><div class="wrap">
-      <h2>Installer StudyWatch</h2>
-      <ol class="steps">
-        <li>Télécharge StudyWatch et ouvre le fichier zip.</li>
-        <li>Ouvre StudyWatch. La première fois, fais un clic droit sur l'app puis « Ouvrir ».</li>
-        <li>Choisis « Installer » : StudyWatch se copie dans ton dossier Applications et démarre avec ta session.</li>
-        <li>Donne-lui l'accessibilité et l'enregistrement de l'écran (StudyWatch › Autorisations te guide).</li>
-        <li>Facultatif : StudyWatch › Compte et aide › Se connecter avec Bazinet.</li>
-      </ol>
-      <p class="note">StudyWatch est signé par Bazinet mais pas encore notarié par Apple, d'où l'étape du clic droit. Les mises à jour, elles, sont vérifiées avec la signature de Bazinet et s'installent seules.</p>
-    </div></section>
-    <section class="block" id="aide"><div class="wrap">
-      <h2>Aide</h2>
-      <p class="sub">Une autre question ? <a href="/support">Écris au support</a> ou envoie un rapport depuis StudyWatch › Compte et aide.</p>
-        <details><summary>Mon Mac dit qu'il ne peut pas vérifier StudyWatch.</summary><p>StudyWatch n'est pas encore distribué par l'App Store. Au premier lancement, fais un clic droit sur StudyWatch puis « Ouvrir », ou va dans Réglages Système › Confidentialité et sécurité et choisis « Ouvrir quand même ». Les mises à jour suivantes s'installent seules.</p></details>
-        <details><summary>Pourquoi StudyWatch demande-t-il l'accessibilité et l'enregistrement de l'écran ?</summary><p>L'accessibilité sert à lire le titre des fenêtres et l'adresse des onglets, l'enregistrement de l'écran à lire le texte des sites inconnus. Ce texte est lu sur ton Mac puis oublié : rien n'est gardé ni envoyé.</p></details>
-        <details><summary>Un site de cours est fermé par erreur.</summary><p>Dans StudyWatch › Aujourd'hui, choisis « C'est pour l'école » à côté du blocage : il ne sera plus jamais fermé. Tu peux aussi l'ajouter dans Blocages › Sites toujours permis, et nous le signaler depuis Compte et aide › Envoyer un rapport.</p></details>
-        <details><summary>J'ai perdu mon code de récupération du mode examen.</summary><p>Le mode examen finit tout seul à l'heure prévue. Si tu dois l'arrêter avant et que ton Mac est connecté à ton compte Bazinet, écris au support depuis ce compte : nous pouvons l'arrêter à distance après avoir vérifié que la demande vient de toi.</p></details>
-        <details><summary>Est-ce que je peux quitter StudyWatch ?</summary><p>Oui, en tout temps depuis la barre des menus, sauf pendant un mode examen que tu as toi-même lancé.</p></details>
-        <details><summary>Qu'est-ce qui est envoyé à Bazinet ?</summary><p>Rien sans compte. Avec un compte Bazinet : l'état (étude, pause, examen), le temps concentré du jour et le journal court (par exemple « poki.com fermé · Jeux vidéo »). Jamais le texte de l'écran, ce que tu tapes ou les adresses complètes. Le journal est gardé 30 jours.</p></details>
-        <details><summary>Comment désinstaller StudyWatch ?</summary><p>StudyWatch › Compte et aide › Désinstaller. Tu choisis de garder ou d'effacer ton historique.</p></details>
-    </div></section>
-    <footer><div class="wrap">
-      <a href="/">Bazinet</a><a href="/privacy">Confidentialité</a><a href="/terms">Conditions</a><a href="/support">Support</a>
-      <p>StudyWatch est fait à Montréal par Bazinet.</p>
-    </div></footer>
-  </main>
-  <main class="hidden" data-legal="en" lang="en">
-    <div class="wrap hero">
-      <div>
-        <div class="eyebrow">StudyWatch for Mac</div>
-        <h1>Study. StudyWatch handles the distractions.</h1>
-        <p class="lead">It closes games, social media and off-topic searches while you study, stops AI coding agents and gives you a real break after every hour. For exams, lock it until the end.</p>
-        <div class="cta">
-          <a class="btn btn-main" href="/studywatch/download">Download for Mac</a>
-          <a class="btn btn-soft" href="#install">How to install it</a>
-        </div>
-        <p class="meta">Free · macOS 14 or later, Apple silicon Mac · Sign in with your Bazinet account (optional)</p>
-      </div>
-      <div class="shot" aria-hidden="true">
-        <div class="ring">42 min</div>
-        <div class="muted">until your 15-min break · goal 2 h · 4 days in a row</div>
-        <div class="row"><span class="dot red"></span>poki.com closed · Video games</div>
-        <div class="row"><span class="dot red"></span>Search "best games" · closed</div>
-        <div class="row"><span class="dot amber"></span>AI coding agent stopped · AI chat still allowed</div>
-        <div class="row"><span class="dot"></span>Khan Academy · Studies</div>
-      </div>
-    </div>
-    <section class="block" id="features"><div class="wrap">
-      <h2>Everything a real study session needs</h2>
-      <p class="sub">StudyWatch looks at the app and page in front of you every two seconds and acts only when it has to.</p>
-      <div class="grid">
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg><h3>Distractions closed</h3><p>Over 900 known sites (games, social media, streaming, betting, shopping) and game apps are closed while you study, on top of your own list.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><h3>Searches and pages judged</h3><p>"games", "online games", celebrity gossip: StudyWatch reads the search, the title and, when needed, the text of unknown sites. Course sites stay open.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg><h3>AI coding agents blocked</h3><p>AI coding agents are stopped while you study, everywhere: Terminal, editors, apps. Chatting with an AI stays allowed as long as the conversation is about your studies.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Chats watched</h3><p>A conversation with an AI that drifts off topic gets a reminder, then a new conversation opens.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Exam mode</h3><p>Locks StudyWatch for 30 minutes to 12 hours. It cannot be quit and its settings cannot change. Only the recovery code, printed or shown once, ends it early.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></svg><h3>Earned breaks</h3><p>After every hour of study, a break where everything unlocks. The meal pause stops the counter without unlocking anything.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h3>Study hours</h3><p>StudyWatch starts and ends study on its own at the hours you choose, day by day.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg><h3>Goal and streak</h3><p>A daily focus goal, your streak of days that reached it, and the week's history.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><h3>Music stays</h3><p>Spotify is never blocked. Study with your music.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><h3>Private by default</h3><p>What StudyWatch sees stays on your Mac. Screen text is read, then forgotten, never kept or sent.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg><h3>Signed updates</h3><p>StudyWatch updates itself. Every release is signed by Bazinet and checked before it installs.</p></div>
-          <div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></svg><h3>It fixes itself</h3><p>If it crashes or stops responding, it restarts on its own, switches to safe mode when needed and can send a report to support.</p></div>
-      </div>
-    </div></section>
-    <section class="block" id="install"><div class="wrap">
-      <h2>Installing StudyWatch</h2>
-      <ol class="steps">
-        <li>Download StudyWatch and open the zip file.</li>
-        <li>Open StudyWatch. The first time, right-click the app and choose Open.</li>
-        <li>Choose Install: StudyWatch copies itself to your Applications folder and starts with your session.</li>
-        <li>Give it Accessibility and Screen Recording (StudyWatch, Permissions guides you).</li>
-        <li>Optional: StudyWatch, Account and help, Sign in with Bazinet.</li>
-      </ol>
-      <p class="note">StudyWatch is signed by Bazinet but not yet notarized by Apple, hence the right-click step. Updates are checked against Bazinet's signature and install themselves.</p>
-    </div></section>
-    <section class="block" id="help"><div class="wrap">
-      <h2>Help</h2>
-      <p class="sub">Another question? <a href="/support">Write to support</a> or send a report from StudyWatch, Account and help.</p>
-        <details><summary>My Mac says it cannot verify StudyWatch.</summary><p>StudyWatch is not distributed through the App Store yet. The first time, right-click StudyWatch and choose Open, or go to System Settings, Privacy & Security and choose Open Anyway. Later updates install themselves.</p></details>
-        <details><summary>Why does StudyWatch ask for Accessibility and Screen Recording?</summary><p>Accessibility reads window titles and tab addresses; Screen Recording reads the text of unknown sites. That text is read on your Mac and forgotten: nothing is kept or sent.</p></details>
-        <details><summary>A course site was closed by mistake.</summary><p>In StudyWatch, Today, choose "It's for school" next to the block: it is never closed again. You can also add it under Blocking, Always allowed sites, and tell us from Account and help, Send a report.</p></details>
-        <details><summary>I lost my exam-mode recovery code.</summary><p>Exam mode ends by itself at the set time. If you need it to end early and your Mac is signed in to your Bazinet account, write to support from that account: we can end it remotely once we have checked the request is yours.</p></details>
-        <details><summary>Can I quit StudyWatch?</summary><p>Yes, any time from the menu bar, except during an exam mode you started yourself.</p></details>
-        <details><summary>What is sent to Bazinet?</summary><p>Nothing without an account. With a Bazinet account: the state (studying, break, exam), today's focus time and the short log (for example "poki.com closed · Video games"). Never screen text, what you type or full addresses. The log is kept 30 days.</p></details>
-        <details><summary>How do I uninstall StudyWatch?</summary><p>StudyWatch, Account and help, Uninstall. You choose whether to keep or erase your history.</p></details>
-    </div></section>
-    <footer><div class="wrap">
-      <a href="/">Bazinet</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a>
-      <p>StudyWatch is made in Montréal by Bazinet.</p>
-    </div></footer>
-  </main>
+    <p class="copyright" data-i18n="t.1d0a6ee1">© 2026 Bazinet.net</p>
+  </footer>
 </body>
 </html>
