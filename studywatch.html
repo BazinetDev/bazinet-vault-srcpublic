@@ -103,28 +103,55 @@
       </div>
     </section>
 
-    <section class="swd-det">
+    <section class="swf">
       <div class="swd-wrap">
-        <h2 data-i18n="swd.deth">What it catches, every 2 seconds</h2>
-        <p class="swd-detp" data-i18n="swd.detp">Outside exam mode you can always quit it from the menu bar.</p>
-        <div class="swd-rows">
-          <div class="swd-row"><p class="swd-big"><b>957</b><span data-i18n="swd.d1u">sites known ahead of time</span></p><div><h3 data-i18n="swd.d1h">Sites and searches</h3><p data-i18n="swd.d1p">Games, social media, streaming, shopping and news sites close. Any other page or search is judged by its words: 1,311 words and phrases, in French and English.</p></div></div>
-          <div class="swd-row"><p class="swd-big"><b>3 s</b><span data-i18n="swd.d2u">to close an app</span></p><div><h3 data-i18n="swd.d2h">Apps and programs</h3><p data-i18n="swd.d2p">Steam, Roblox, Discord and the like are quit, forced after 3 seconds. Games never seen before are caught by their own bundle: Unity, Unreal or Godot inside, a games category, a Steam or Epic folder. Games started from the Terminal, like Minecraft Java, are caught too.</p></div></div>
-          <div class="swd-row"><p class="swd-big"><b>2 s</b><span data-i18n="swd.d3u">between checks</span></p><div><h3 data-i18n="swd.d3h">Screen and videos</h3><p data-i18n="swd.d3p">The window in front is read on your Mac, so a page with a vague title still gets caught. Each YouTube video is judged on its own: lessons stay, the rest closes. Screen text is never kept or sent.</p></div></div>
-          <div class="swd-row"><p class="swd-big"><b>0</b><span data-i18n="swd.d4u">AI coding agents while studying</span></p><div><h3 data-i18n="swd.d4h">AI chats and agents</h3><p data-i18n="swd.d4p">An AI chat stays open while it is about your courses. Off topic, you get reminders, then it leaves the chat for a new one. AI coding agents are stopped while you study: in the Terminal, in editors and on the web.</p></div></div>
-          <div class="swd-row"><p class="swd-big"><b>10 s</b><span data-i18n="swd.d5u">to come back</span></p><div><h3 data-i18n="swd.d5h">Hard to get around</h3><p data-i18n="swd.d5p">Force-quit it and it comes back. In exam mode: no quitting or settings, Terminal, Activity Monitor and System Settings close, a guard brings it back within 10 seconds, and the lock lives in three copies. The code is never stored, only checked.</p></div></div>
+        <h2 data-i18n="swf.h">What StudyWatch does while you study</h2>
+        <p class="swf-lead" data-i18n="swf.p">Screens from the app. It checks the window in front every 2 seconds, on your Mac.</p>
+        <div class="swf-grid">
+          <article class="swf-card is-wide">
+            <div class="swf-txt">
+              <p class="swf-k" data-i18n="swf.k1">Sites, searches, videos</p>
+              <h3 data-i18n="swf.h1">Choose what closes.</h3>
+              <p data-i18n="swf.p1">Games, social media, streaming, shopping, news: switch on what closes. Any other page or search is judged by its title and its text, and each YouTube video by its channel and description. Your music keeps playing.</p>
+            </div>
+            <figure class="swf-shot"><img data-i18n-attr="alt:swf.a1" alt="The Blocking page: YouTube for studying only, and a switch for each category." class="h-light" src="/img/studywatch/sw-cats-light.jpg" width="1200" height="863" loading="lazy"><img data-i18n-attr="alt:swf.a1" alt="The Blocking page: YouTube for studying only, and a switch for each category." class="h-dark" src="/img/studywatch/sw-cats-dark.jpg" width="1200" height="863" loading="lazy"></figure>
+          </article>
+          <article class="swf-card">
+            <div class="swf-txt">
+              <p class="swf-k" data-i18n="swf.k2">Apps and games</p>
+              <h3 data-i18n="swf.h2">Steam, Roblox, Discord: closed.</h3>
+              <p data-i18n="swf.p2">Distracting apps are quit, even a game it has never seen. A mistake? “It’s for school” opens it again, and StudyWatch remembers.</p>
+            </div>
+            <figure class="swf-shot"><img data-i18n-attr="alt:swf.a2" alt="Latest blocks: poki.com, a games search, Steam, instagram.com and youtube.com, each with an It’s for school button." class="h-light" src="/img/studywatch/sw-recent-light.jpg" width="1200" height="336" loading="lazy"><img data-i18n-attr="alt:swf.a2" alt="Latest blocks: poki.com, a games search, Steam, instagram.com and youtube.com, each with an It’s for school button." class="h-dark" src="/img/studywatch/sw-recent-dark.jpg" width="1200" height="336" loading="lazy"></figure>
+          </article>
+          <article class="swf-card">
+            <div class="swf-txt">
+              <p class="swf-k" data-i18n="swf.k3">Breaks</p>
+              <h3 data-i18n="swf.h3">One hour of study, fifteen minutes off.</h3>
+              <p data-i18n="swf.p3">During the break everything opens, then studying starts again by itself. Meal pause stops the clock and keeps everything closed.</p>
+            </div>
+            <figure class="swf-shot"><img data-i18n-attr="alt:swf.a3" alt="Studying: 42 minutes until a 15-minute break, with the Meal pause button." class="h-light" src="/img/studywatch/sw-study-light.jpg" width="1200" height="322" loading="lazy"><img data-i18n-attr="alt:swf.a3" alt="Studying: 42 minutes until a 15-minute break, with the Meal pause button." class="h-dark" src="/img/studywatch/sw-study-dark.jpg" width="1200" height="322" loading="lazy"></figure>
+          </article>
+          <article class="swf-card">
+            <div class="swf-txt">
+              <p class="swf-k" data-i18n="swf.k5">History</p>
+              <h3 data-i18n="swf.h5">Your last seven days.</h3>
+              <p data-i18n="swf.p5">Focus and off-topic time for each day, and the apps and sites you used most.</p>
+            </div>
+            <figure class="swf-shot"><img data-i18n-attr="alt:swf.a5" alt="History: focus time per day for a week, then the apps and sites used most." class="h-light" src="/img/studywatch/sw-hist-light.jpg" width="1200" height="742" loading="lazy"><img data-i18n-attr="alt:swf.a5" alt="History: focus time per day for a week, then the apps and sites used most." class="h-dark" src="/img/studywatch/sw-hist-dark.jpg" width="1200" height="742" loading="lazy"></figure>
+          </article>
         </div>
       </div>
     </section>
 
     <section class="swd-more">
       <div class="swd-wrap">
-        <h2 data-i18n="swd.more">While you study</h2>
+        <h2 data-i18n="swd.more">Watch it work</h2>
 
         <div class="swd-panel swd-scene" id="swd-s1">
           <div class="swd-play">
             <h3 data-i18n="swd.p4h">An AI chat that sticks to your courses.</h3>
-            <p class="swd-sub" data-i18n="swd.p4p">On topic, the chat goes on. Off topic: two reminders, then a new chat.</p>
+            <p class="swd-sub" data-i18n="swd.p4p">Ask anything about your courses: the chat stays open. Off topic: two reminders, then a new chat.</p>
             <div class="swd-chat">
               <div class="swd-chat-h"><b><span data-i18n="swd.chatt">AI chat</span></b><span><span data-i18n="swd.goal2">Studying for: calculus exam</span></span></div>
               <div class="swd-msgs" id="swd-msgs" aria-live="polite"></div>
@@ -136,7 +163,7 @@
               <div class="swd-term-h"><i></i><i></i><i></i><span>Terminal</span></div>
               <pre id="swd-term"></pre>
             </div>
-            <p class="swd-sub" data-i18n="swd.termp">AI coding agents are stopped while you study: in the Terminal, in editors and on the web.</p>
+            <p class="swd-sub" data-i18n="swd.termp">An agent that writes the code for you is another story: it stops until your break.</p>
           </div>
         </div>
 
@@ -163,23 +190,9 @@
               <div class="swd-code"><span class="swd-pin" id="swd-pin"></span><span class="swd-act"><span data-i18n="swd.unlock">Unlock</span></span></div>
               <p class="swd-st" id="swd-lst" aria-live="polite"></p>
             </div>
-            <figure class="swd-real"><img data-i18n-attr="alt:swd.a.lock" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-light" src="/img/studywatch/sw-lock-light.jpg" width="1200" height="241" loading="lazy"><img data-i18n-attr="alt:swd.a.lock" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-dark" src="/img/studywatch/sw-lock-dark.jpg" width="1200" height="241" loading="lazy"><figcaption><span data-i18n="swd.inapp2">In the app</span></figcaption></figure>
+            <p class="swd-sub" data-i18n="swf.p4">No quitting and no settings until the time you chose. Only the code printed when it starts can stop it early. Outside exam mode, you can always quit from the menu bar.</p>
+            <figure class="swf-inapp"><img data-i18n-attr="alt:swf.a4" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-light" src="/img/studywatch/sw-exam-light.jpg" width="1200" height="240" loading="lazy"><img data-i18n-attr="alt:swf.a4" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-dark" src="/img/studywatch/sw-exam-dark.jpg" width="1200" height="240" loading="lazy"><figcaption><span data-i18n="swd.inapp2">In the app</span></figcaption></figure>
           </div>
-        </div>
-
-        <div class="swd-panel swd-scene" id="swd-s3">
-          <div class="swd-play">
-            <h3 data-i18n="swd.p1h">One hour of study, fifteen minutes off.</h3>
-            <div class="swd-timer">
-              <div class="swd-ring" id="swd-ring"><b id="swd-min">42 min</b><small id="swd-minl"></small></div>
-              <div class="swd-ctl">
-                <p class="swd-clock" id="swd-clock"></p>
-                <p class="swd-st" id="swd-st" aria-live="polite"></p>
-              </div>
-            </div>
-            <button type="button" class="swd-again" data-again="3"><span data-i18n="swd.againb">Watch again</span></button>
-          </div>
-          <figure class="swd-real"><img data-i18n-attr="alt:swd.a.ring" alt="In the app: 42 minutes until a 15-minute break, with the meal pause button." class="h-light" src="/img/studywatch/sw-ring-light.jpg" width="1200" height="346" loading="lazy"><img data-i18n-attr="alt:swd.a.ring" alt="In the app: 42 minutes until a 15-minute break, with the meal pause button." class="h-dark" src="/img/studywatch/sw-ring-dark.jpg" width="1200" height="346" loading="lazy"><img data-i18n-attr="alt:swd.a.pauses" alt="Break settings: study 60 minutes, break 15 minutes." class="h-light is-2" src="/img/studywatch/sw-pauses-light.jpg" width="1200" height="265" loading="lazy"><img data-i18n-attr="alt:swd.a.pauses" alt="Break settings: study 60 minutes, break 15 minutes." class="h-dark is-2" src="/img/studywatch/sw-pauses-dark.jpg" width="1200" height="265" loading="lazy"><figcaption><span data-i18n="swd.inapp">In the app</span></figcaption></figure>
         </div>
 
         <div class="swd-panel swd-scene" id="swd-s4">
@@ -195,7 +208,6 @@
               <button type="button" class="swd-act" id="swd-replay"><span data-i18n="swd.replay">Replay the day</span></button>
             </div>
           </div>
-          <figure class="swd-real"><img data-i18n-attr="alt:swd.a.chart" alt="In the app: focus time for each of the last seven days, and the apps and sites used most." class="h-light" src="/img/studywatch/sw-chart-light.jpg" width="1200" height="435" loading="lazy"><img data-i18n-attr="alt:swd.a.chart" alt="In the app: focus time for each of the last seven days, and the apps and sites used most." class="h-dark" src="/img/studywatch/sw-chart-dark.jpg" width="1200" height="435" loading="lazy"><figcaption><span data-i18n="swd.inapp3">In the app</span></figcaption></figure>
         </div>
         </div>
       

@@ -952,30 +952,6 @@
       "studywatch.html"
     ]
   },
-  "swd.a.chart": {
-    "en": "In the app: focus time for each of the last seven days, and the apps and sites used most.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.a.lock": {
-    "en": "In the app: exam mode until 18 h 30, with the recovery code field.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.a.pauses": {
-    "en": "Break settings: study 60 minutes, break 15 minutes.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.a.ring": {
-    "en": "In the app: 42 minutes until a 15-minute break, with the meal pause button.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
   "swd.againb": {
     "en": "Watch again",
     "pages": [
@@ -1042,108 +1018,6 @@
       "studywatch.html"
     ]
   },
-  "swd.d1h": {
-    "en": "Sites and searches",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d1p": {
-    "en": "Games, social media, streaming, shopping and news sites close. Any other page or search is judged by its words: 1,311 words and phrases, in French and English.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d1u": {
-    "en": "sites known ahead of time",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d2h": {
-    "en": "Apps and programs",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d2p": {
-    "en": "Steam, Roblox, Discord and the like are quit, forced after 3 seconds. Games never seen before are caught by their own bundle: Unity, Unreal or Godot inside, a games category, a Steam or Epic folder. Games started from the Terminal, like Minecraft Java, are caught too.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d2u": {
-    "en": "to close an app",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d3h": {
-    "en": "Screen and videos",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d3p": {
-    "en": "The window in front is read on your Mac, so a page with a vague title still gets caught. Each YouTube video is judged on its own: lessons stay, the rest closes. Screen text is never kept or sent.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d3u": {
-    "en": "between checks",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d4h": {
-    "en": "AI chats and agents",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d4p": {
-    "en": "An AI chat stays open while it is about your courses. Off topic, you get reminders, then it leaves the chat for a new one. AI coding agents are stopped while you study: in the Terminal, in editors and on the web.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d4u": {
-    "en": "AI coding agents while studying",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d5h": {
-    "en": "Hard to get around",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d5p": {
-    "en": "Force-quit it and it comes back. In exam mode: no quitting or settings, Terminal, Activity Monitor and System Settings close, a guard brings it back within 10 seconds, and the lock lives in three copies. The code is never stored, only checked.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.d5u": {
-    "en": "to come back",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.deth": {
-    "en": "What it catches, every 2 seconds",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.detp": {
-    "en": "Outside exam mode you can always quit it from the menu bar.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
   "swd.end": {
     "en": "Your next study session can start now.",
     "pages": [
@@ -1192,19 +1066,7 @@
       "studywatch.html"
     ]
   },
-  "swd.inapp": {
-    "en": "In the app",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
   "swd.inapp2": {
-    "en": "In the app",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "swd.inapp3": {
     "en": "In the app",
     "pages": [
       "studywatch.html"
@@ -1223,7 +1085,7 @@
     ]
   },
   "swd.more": {
-    "en": "While you study",
+    "en": "Watch it work",
     "pages": [
       "studywatch.html"
     ]
@@ -1246,12 +1108,6 @@
       "studywatch.html"
     ]
   },
-  "swd.p1h": {
-    "en": "One hour of study, fifteen minutes off.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
   "swd.p3h": {
     "en": "See where your time went.",
     "pages": [
@@ -1265,7 +1121,7 @@
     ]
   },
   "swd.p4p": {
-    "en": "On topic, the chat goes on. Off topic: two reminders, then a new chat.",
+    "en": "Ask anything about your courses: the chat stays open. Off topic: two reminders, then a new chat.",
     "pages": [
       "studywatch.html"
     ]
@@ -1301,7 +1157,7 @@
     ]
   },
   "swd.termp": {
-    "en": "AI coding agents are stopped while you study: in the Terminal, in editors and on the web.",
+    "en": "An agent that writes the code for you is another story: it stops until your break.",
     "pages": [
       "studywatch.html"
     ]
@@ -1350,6 +1206,126 @@
   },
   "swd.x6": {
     "en": "Restart the Mac",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.a1": {
+    "en": "The Blocking page: YouTube for studying only, and a switch for each category.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.a2": {
+    "en": "Latest blocks: poki.com, a games search, Steam, instagram.com and youtube.com, each with an It’s for school button.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.a3": {
+    "en": "Studying: 42 minutes until a 15-minute break, with the Meal pause button.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.a4": {
+    "en": "In the app: exam mode until 18 h 30, with the recovery code field.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.a5": {
+    "en": "History: focus time per day for a week, then the apps and sites used most.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.h": {
+    "en": "What StudyWatch does while you study",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.h1": {
+    "en": "Choose what closes.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.h2": {
+    "en": "Steam, Roblox, Discord: closed.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.h3": {
+    "en": "One hour of study, fifteen minutes off.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.h5": {
+    "en": "Your last seven days.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.k1": {
+    "en": "Sites, searches, videos",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.k2": {
+    "en": "Apps and games",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.k3": {
+    "en": "Breaks",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.k5": {
+    "en": "History",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.p": {
+    "en": "Screens from the app. It checks the window in front every 2 seconds, on your Mac.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.p1": {
+    "en": "Games, social media, streaming, shopping, news: switch on what closes. Any other page or search is judged by its title and its text, and each YouTube video by its channel and description. Your music keeps playing.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.p2": {
+    "en": "Distracting apps are quit, even a game it has never seen. A mistake? “It’s for school” opens it again, and StudyWatch remembers.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.p3": {
+    "en": "During the break everything opens, then studying starts again by itself. Meal pause stops the clock and keeps everything closed.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.p4": {
+    "en": "No quitting and no settings until the time you chose. Only the code printed when it starts can stop it early. Outside exam mode, you can always quit from the menu bar.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swf.p5": {
+    "en": "Focus and off-topic time for each day, and the apps and sites you used most.",
     "pages": [
       "studywatch.html"
     ]
