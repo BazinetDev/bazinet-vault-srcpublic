@@ -919,116 +919,8 @@
       "index.html"
     ]
   },
-  "sw.a.blocks": {
-    "en": "Recent blocks: poki.com, a search for best games 2026, Steam, instagram.com and youtube.com, each with a button to allow it for school.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.a.cats": {
-    "en": "Blocking categories: games, social media, video and streaming switched on, music switched off.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.a.day": {
-    "en": "Your day from 9 h to 16 h: focused stretches in green, off-topic moments in red.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.a.lock": {
-    "en": "Exam mode until 18 h 30, with a field for the recovery code.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.a.pauses": {
-    "en": "Break settings: 15 minutes of break after each hour of study.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.a.ring": {
-    "en": "Study in progress: 42 minutes until a 15-minute break, with buttons for a meal pause and to end studying.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.a.stats": {
-    "en": "Today: 2 h 14 focused, 6 minutes off topic, 7 blocks, and a 3-hour daily goal on a 4-day streak.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.any": {
-    "en": "any of them",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.b.n": {
-    "en": "Bonus",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.b1": {
-    "en": "Spotify is never blocked. Your music stays.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.b2": {
-    "en": "Screen text is read on your Mac, then forgotten. Never kept, never sent.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.b3": {
-    "en": "Sign in with your Bazinet account to keep your streak and settings everywhere.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.b4": {
-    "en": "Updates install themselves, checked against Bazinet’s signature.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.course": {
-    "en": "Course:",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
   "sw.dl": {
     "en": "Download for Mac",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.end": {
-    "en": "Hand in your copy: your next study session starts now.",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.fine": {
-    "en": "Free · macOS 14 or later, Apple silicon",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.h1a": {
-    "en": "StudyWatch,",
-    "pages": [
-      "studywatch.html"
-    ]
-  },
-  "sw.h1b": {
-    "en": "the best app for studying.",
     "pages": [
       "studywatch.html"
     ]
@@ -1045,152 +937,260 @@
       "studywatch.html"
     ]
   },
-  "sw.lead": {
-    "en": "Games, social media and off-topic searches close during study. Every hour earns you a real break. For exams, everything locks until the end.",
+  "swd.a.app": {
+    "en": "The StudyWatch window: studying, 42 minutes until a break, 2 h 14 of focus today.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.length": {
-    "en": "Length:",
+  "swd.a.chart": {
+    "en": "In the app: focus time for each of the last seven days, and the apps and sites used most.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.name": {
-    "en": "Name:",
+  "swd.a.lock": {
+    "en": "In the app: exam mode until 18 h 30, with the recovery code field.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q1.a": {
-    "en": "Answer: it all closes during study.",
+  "swd.a.pauses": {
+    "en": "Break settings: study 60 minutes, break 15 minutes.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q1.h": {
-    "en": "Why can’t you study?",
+  "swd.a.ring": {
+    "en": "In the app: 42 minutes until a 15-minute break, with the meal pause button.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q1.n": {
-    "en": "Question 1",
+  "swd.chip0": {
+    "en": "poki.com",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q1.p": {
-    "en": "A game tab, a search about the grad party, one more video. Over 900 sites and game apps are known ahead of time, and any page or search is judged by what it says.",
+  "swd.chip1": {
+    "en": "best games 2026",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q2.a": {
-    "en": "Answer: your courses stay open.",
+  "swd.chip2": {
+    "en": "Mr Beast challenge",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q2.h": {
-    "en": "And if it was for a course?",
+  "swd.chip3": {
+    "en": "Derivatives explained",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q2.n": {
-    "en": "Question 2",
+  "swd.chip4": {
+    "en": "minecraft seeds",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q2.p": {
-    "en": "Course sites like LÉA, Khan Academy and Alloprof stay open. Something closed by mistake? One click on “It’s for school” and it never closes again. You choose what counts as a distraction, by category.",
+  "swd.chip5": {
+    "en": "derivative of x²",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q3.a": {
-    "en": "Answer: they’re earned.",
+  "swd.chip6": {
+    "en": "instagram.com",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q3.h": {
-    "en": "What about breaks?",
+  "swd.chip7": {
+    "en": "khanacademy.org",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q3.n": {
-    "en": "Question 3",
+  "swd.chip8": {
+    "en": "open.spotify.com",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q3.p": {
-    "en": "Every hour of study gives you fifteen minutes where everything unlocks. Going to eat? The meal pause stops the clock without turning anything back on.",
+  "swd.end": {
+    "en": "Your next study session can start now.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q4.a": {
-    "en": "Answer: down to the minute.",
+  "swd.endp": {
+    "en": "Screen text is read on your Mac, then forgotten. Sign in with your Bazinet account to keep your streak.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q4.h": {
-    "en": "How much did you really study?",
+  "swd.fine": {
+    "en": "macOS 14 or later, Apple silicon. Spotify is never blocked.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q4.n": {
-    "en": "Question 4",
+  "swd.goal": {
+    "en": "Studying for:",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q4.p": {
-    "en": "Your focused time, the minutes you drifted, a daily goal and a streak. The week shows which apps and sites helped, and which didn’t.",
+  "swd.goalv": {
+    "en": "calculus exam",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q5.a": {
-    "en": "Answer: only your six-digit code stops it.",
+  "swd.h1a": {
+    "en": "Go on,",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q5.h": {
-    "en": "And the night before the exam?",
+  "swd.h1b": {
+    "en": "try to get distracted.",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q5.n": {
-    "en": "Question 5",
+  "swd.inapp": {
+    "en": "In the app",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.q5.p": {
-    "en": "Exam mode locks everything from 30 minutes to 12 hours. No quitting, no breaks, no changing settings before the time you chose.",
+  "swd.inapp2": {
+    "en": "In the app",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.upto": {
-    "en": "up to 12 h",
+  "swd.inapp3": {
+    "en": "In the app",
     "pages": [
       "studywatch.html"
     ]
   },
-  "sw.you": {
-    "en": "you",
+  "swd.kick": {
+    "en": "StudyWatch · for Mac · free",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.lead": {
+    "en": "Type a game, a video or a search in the window. What distracts you closes. Your courses stay open.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.mealb": {
+    "en": "Meal pause",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.more": {
+    "en": "Three more things to try",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.n1": {
+    "en": "focused",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.n2": {
+    "en": "off topic",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.n3": {
+    "en": "closed",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.p1h": {
+    "en": "One hour of study, fifteen minutes off.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.p2h": {
+    "en": "Until the end. For real.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.p3h": {
+    "en": "See where your time went.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.ph": {
+    "en": "Type a site or a search",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.pin": {
+    "en": "Recovery code",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.quit": {
+    "en": "Quit StudyWatch",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.replay": {
+    "en": "Replay the day",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.slip": {
+    "en": "Printed code:",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.t1": {
+    "en": "The earned break",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.t2": {
+    "en": "Exam mode",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.t3": {
+    "en": "Your day",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.unlock": {
+    "en": "Unlock",
     "pages": [
       "studywatch.html"
     ]
