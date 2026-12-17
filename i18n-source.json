@@ -1021,6 +1021,108 @@
       "studywatch.html"
     ]
   },
+  "swd.d1h": {
+    "en": "Sites and searches",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d1p": {
+    "en": "Games, social media, streaming, shopping and news sites close. Any other page or search is judged by its words: 1,311 words and phrases, in French and English.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d1u": {
+    "en": "sites known ahead of time",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d2h": {
+    "en": "Apps and programs",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d2p": {
+    "en": "Steam, Roblox, Discord and the like are quit, forced after 3 seconds. Games never seen before are caught by their own bundle: Unity, Unreal or Godot inside, a games category, a Steam or Epic folder. Games started from the Terminal, like Minecraft Java, are caught too.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d2u": {
+    "en": "to close an app",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d3h": {
+    "en": "Screen and videos",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d3p": {
+    "en": "The window in front is read on your Mac, so a page with a vague title still gets caught. Each YouTube video is judged on its own: lessons stay, the rest closes. Screen text is never kept or sent.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d3u": {
+    "en": "between checks",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d4h": {
+    "en": "AI chats and agents",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d4p": {
+    "en": "An AI chat stays open while it is about your courses. Off topic, you get reminders, then it leaves the chat for a new one. AI coding agents are stopped while you study: in the Terminal, in editors and on the web.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d4u": {
+    "en": "AI coding agents while studying",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d5h": {
+    "en": "Hard to get around",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d5p": {
+    "en": "Force-quit it and it comes back. In exam mode: no quitting or settings, Terminal, Activity Monitor and System Settings close, a guard brings it back within 10 seconds, and the lock lives in three copies. The code is never stored, only checked.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.d5u": {
+    "en": "to come back",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.deth": {
+    "en": "What it catches, every 2 seconds",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.detp": {
+    "en": "Outside exam mode you can always quit it from the menu bar.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "swd.end": {
     "en": "Your next study session can start now.",
     "pages": [
@@ -1100,7 +1202,7 @@
     ]
   },
   "swd.more": {
-    "en": "Three more things to try",
+    "en": "Three things to try",
     "pages": [
       "studywatch.html"
     ]
