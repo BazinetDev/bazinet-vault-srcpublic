@@ -119,95 +119,70 @@
 
     <section class="swd-more">
       <div class="swd-wrap">
-        <h2 data-i18n="swd.more">Five things to try</h2>
-        <div class="swd-tabs" role="tablist">
-          <button type="button" role="tab" id="swd-t4" aria-controls="swd-p4" aria-selected="true" class="swd-tab"><span data-i18n="swd.t4">AI chats</span></button>
-          <button type="button" role="tab" id="swd-t5" aria-controls="swd-p5" aria-selected="false" class="swd-tab" tabindex="-1"><span data-i18n="swd.t5">Try to cheat</span></button>
-          <button type="button" role="tab" id="swd-t1" aria-controls="swd-p1" aria-selected="false" class="swd-tab" tabindex="-1"><span data-i18n="swd.t1">The earned break</span></button>
-          <button type="button" role="tab" id="swd-t2" aria-controls="swd-p2" aria-selected="false" class="swd-tab" tabindex="-1"><span data-i18n="swd.t2">Exam mode</span></button>
-          <button type="button" role="tab" id="swd-t3" aria-controls="swd-p3" aria-selected="false" class="swd-tab" tabindex="-1"><span data-i18n="swd.t3">Your day</span></button>
-        </div>
+        <h2 data-i18n="swd.more">While you study</h2>
 
-        <div class="swd-panel" role="tabpanel" id="swd-p4" aria-labelledby="swd-t4">
+        <div class="swd-panel swd-scene" id="swd-s1">
           <div class="swd-play">
             <h3 data-i18n="swd.p4h">An AI chat that sticks to your courses.</h3>
+            <p class="swd-sub" data-i18n="swd.p4p">On topic, the chat goes on. Off topic: two reminders, then a new chat.</p>
             <div class="swd-chat">
               <div class="swd-chat-h"><b><span data-i18n="swd.chatt">AI chat</span></b><span><span data-i18n="swd.goal2">Studying for: calculus exam</span></span></div>
               <div class="swd-msgs" id="swd-msgs" aria-live="polite"></div>
-              <form class="swd-chatf" id="swd-chatf" autocomplete="off">
-                <input id="swd-cq" maxlength="140" data-i18n-attr="placeholder:swd.cph,aria-label:swd.cph" placeholder="Write a message" aria-label="Write a message">
-                <button type="submit" class="swd-act"><span data-i18n="swd.send">Send</span></button>
-              </form>
             </div>
-            <div class="swd-chips is-chat">
-              <button type="button" class="swd-chip" data-c="0"><span data-i18n="swd.cc0">Explain the chain rule with an example</span></button>
-              <button type="button" class="swd-chip" data-c="1"><span data-i18n="swd.cc1">Best Fortnite build for ranked?</span></button>
-              <button type="button" class="swd-chip" data-c="2"><span data-i18n="swd.cc2">Help me debug my React app, npm run build fails</span></button>
-              <button type="button" class="swd-chip" data-c="3"><span data-i18n="swd.cc3">Tell me a joke</span></button>
-            </div>
+            <button type="button" class="swd-again" data-again="1"><span data-i18n="swd.againb">Watch again</span></button>
           </div>
-          <div class="swd-how">
-            <p class="swd-howk" data-i18n="swd.howk">How a chat is judged</p>
-            <ol>
-              <li><span data-i18n="swd.how1">The chat’s title and the conversation on screen are read on your Mac.</span></li>
-              <li><span data-i18n="swd.how2">About your courses or your goal: it stays open.</span></li>
-              <li><span data-i18n="swd.how3">Games, videos or code: reminders, then the chat is left for a new one.</span></li>
-              <li><span data-i18n="swd.how4">Nothing to do with school: a reminder. In exam mode, it closes.</span></li>
-              <li><span data-i18n="swd.how5">AI coding agents are stopped while you study.</span></li>
-            </ol>
+          <div class="swd-side">
+            <div class="swd-term" aria-live="polite">
+              <div class="swd-term-h"><i></i><i></i><i></i><span>Terminal</span></div>
+              <pre id="swd-term"></pre>
+            </div>
+            <p class="swd-sub" data-i18n="swd.termp">AI coding agents are stopped while you study: in the Terminal, in editors and on the web.</p>
           </div>
         </div>
 
-        <div class="swd-panel" role="tabpanel" id="swd-p5" aria-labelledby="swd-t5" hidden>
+        <div class="swd-panel swd-scene" id="swd-s2">
           <div class="swd-play">
-            <h3 data-i18n="swd.p5h">Exam mode is on until 18 h 30. Get out of it.</h3>
+            <h3 data-i18n="swd.p5h">Exam mode until 18 h 30. Every way out, tried.</h3>
             <ol class="swd-cheats" id="swd-cheats">
-              <li><span><span data-i18n="swd.x0">Quit from the menu bar</span></span><button type="button" class="swd-act" data-x="0"><span data-i18n="swd.try">Try</span></button><em></em></li>
-              <li><span><span data-i18n="swd.x1">Force quit (⌥⌘Esc)</span></span><button type="button" class="swd-act" data-x="1"><span data-i18n="swd.try">Try</span></button><em></em></li>
-              <li><span><span data-i18n="swd.x2">Open Activity Monitor</span></span><button type="button" class="swd-act" data-x="2"><span data-i18n="swd.try">Try</span></button><em></em></li>
-              <li><span><span data-i18n="swd.x3">kill -9 in the Terminal</span></span><button type="button" class="swd-act" data-x="3"><span data-i18n="swd.try">Try</span></button><em></em></li>
-              <li><span><span data-i18n="swd.x4">Change the settings</span></span><button type="button" class="swd-act" data-x="4"><span data-i18n="swd.try">Try</span></button><em></em></li>
-              <li><span><span data-i18n="swd.x5">Delete the lock file</span></span><button type="button" class="swd-act" data-x="5"><span data-i18n="swd.try">Try</span></button><em></em></li>
-              <li><span><span data-i18n="swd.x6">Restart the Mac</span></span><button type="button" class="swd-act" data-x="6"><span data-i18n="swd.try">Try</span></button><em></em></li>
+              <li><span><span data-i18n="swd.x0">Quit from the menu bar</span></span><em></em></li>
+              <li><span><span data-i18n="swd.x1">Force quit (⌥⌘Esc)</span></span><em></em></li>
+              <li><span><span data-i18n="swd.x2">Open Activity Monitor</span></span><em></em></li>
+              <li><span><span data-i18n="swd.x3">kill -9 in the Terminal</span></span><em></em></li>
+              <li><span><span data-i18n="swd.x4">Change the settings</span></span><em></em></li>
+              <li><span><span data-i18n="swd.x5">Delete the lock file</span></span><em></em></li>
+              <li><span><span data-i18n="swd.x6">Restart the Mac</span></span><em></em></li>
             </ol>
             <p class="swd-st" id="swd-xc" aria-live="polite"></p>
+            <button type="button" class="swd-again" data-again="2"><span data-i18n="swd.againb">Watch again</span></button>
           </div>
-          <figure class="swd-real"><img data-i18n-attr="alt:swd.a.lock2" alt="In the app: exam mode until 18 h 30. Only the six-digit recovery code ends it early." class="h-light" src="/img/studywatch/sw-lock-light.jpg" width="1200" height="241" loading="lazy"><img data-i18n-attr="alt:swd.a.lock2" alt="In the app: exam mode until 18 h 30. Only the six-digit recovery code ends it early." class="h-dark" src="/img/studywatch/sw-lock-dark.jpg" width="1200" height="241" loading="lazy"><figcaption><span data-i18n="swd.inapp4">In the app</span></figcaption></figure>
+          <div class="swd-side">
+            <div class="swd-lock" id="swd-lock">
+              <p class="swd-lock-t"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b id="swd-lock-t"></b></p>
+              <span class="swd-act is-quit" id="swd-quit"><span data-i18n="swd.quit">Quit StudyWatch</span></span>
+              <div class="swd-slip"><span data-i18n="swd.slip">Printed code:</span> <b>482 913</b></div>
+              <div class="swd-code"><span class="swd-pin" id="swd-pin"></span><span class="swd-act"><span data-i18n="swd.unlock">Unlock</span></span></div>
+              <p class="swd-st" id="swd-lst" aria-live="polite"></p>
+            </div>
+            <figure class="swd-real"><img data-i18n-attr="alt:swd.a.lock" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-light" src="/img/studywatch/sw-lock-light.jpg" width="1200" height="241" loading="lazy"><img data-i18n-attr="alt:swd.a.lock" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-dark" src="/img/studywatch/sw-lock-dark.jpg" width="1200" height="241" loading="lazy"><figcaption><span data-i18n="swd.inapp2">In the app</span></figcaption></figure>
+          </div>
         </div>
 
-        <div class="swd-panel" role="tabpanel" id="swd-p1" aria-labelledby="swd-t1" hidden>
+        <div class="swd-panel swd-scene" id="swd-s3">
           <div class="swd-play">
             <h3 data-i18n="swd.p1h">One hour of study, fifteen minutes off.</h3>
             <div class="swd-timer">
               <div class="swd-ring" id="swd-ring"><b id="swd-min">42 min</b><small id="swd-minl"></small></div>
               <div class="swd-ctl">
-                <button type="button" class="swd-act" id="swd-skip"></button>
-                <label class="swd-meal"><input type="checkbox" id="swd-meal"> <span data-i18n="swd.mealb">Meal pause</span></label>
+                <p class="swd-clock" id="swd-clock"></p>
                 <p class="swd-st" id="swd-st" aria-live="polite"></p>
               </div>
             </div>
+            <button type="button" class="swd-again" data-again="3"><span data-i18n="swd.againb">Watch again</span></button>
           </div>
           <figure class="swd-real"><img data-i18n-attr="alt:swd.a.ring" alt="In the app: 42 minutes until a 15-minute break, with the meal pause button." class="h-light" src="/img/studywatch/sw-ring-light.jpg" width="1200" height="346" loading="lazy"><img data-i18n-attr="alt:swd.a.ring" alt="In the app: 42 minutes until a 15-minute break, with the meal pause button." class="h-dark" src="/img/studywatch/sw-ring-dark.jpg" width="1200" height="346" loading="lazy"><img data-i18n-attr="alt:swd.a.pauses" alt="Break settings: study 60 minutes, break 15 minutes." class="h-light is-2" src="/img/studywatch/sw-pauses-light.jpg" width="1200" height="265" loading="lazy"><img data-i18n-attr="alt:swd.a.pauses" alt="Break settings: study 60 minutes, break 15 minutes." class="h-dark is-2" src="/img/studywatch/sw-pauses-dark.jpg" width="1200" height="265" loading="lazy"><figcaption><span data-i18n="swd.inapp">In the app</span></figcaption></figure>
         </div>
 
-        <div class="swd-panel" role="tabpanel" id="swd-p2" aria-labelledby="swd-t2" hidden>
-          <div class="swd-play">
-            <h3 data-i18n="swd.p2h">Until the end. For real.</h3>
-            <div class="swd-lock" id="swd-lock">
-              <p class="swd-lock-t"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b id="swd-lock-t"></b></p>
-              <button type="button" class="swd-act is-quit" id="swd-quit"><span data-i18n="swd.quit">Quit StudyWatch</span></button>
-              <div class="swd-slip"><span data-i18n="swd.slip">Printed code:</span> <b>482 913</b></div>
-              <form class="swd-code" id="swd-code" autocomplete="off">
-                <input id="swd-pin" inputmode="numeric" maxlength="7" data-i18n-attr="placeholder:swd.pin,aria-label:swd.pin" placeholder="Recovery code" aria-label="Recovery code">
-                <button type="submit" class="swd-act"><span data-i18n="swd.unlock">Unlock</span></button>
-              </form>
-              <p class="swd-st" id="swd-lst" aria-live="polite"></p>
-            </div>
-          </div>
-          <figure class="swd-real"><img data-i18n-attr="alt:swd.a.lock" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-light" src="/img/studywatch/sw-lock-light.jpg" width="1200" height="241" loading="lazy"><img data-i18n-attr="alt:swd.a.lock" alt="In the app: exam mode until 18 h 30, with the recovery code field." class="h-dark" src="/img/studywatch/sw-lock-dark.jpg" width="1200" height="241" loading="lazy"><figcaption><span data-i18n="swd.inapp2">In the app</span></figcaption></figure>
-        </div>
-
-        <div class="swd-panel" role="tabpanel" id="swd-p3" aria-labelledby="swd-t3" hidden>
+        <div class="swd-panel swd-scene" id="swd-s4">
           <div class="swd-play">
             <h3 data-i18n="swd.p3h">See where your time went.</h3>
             <div class="swd-day" id="swd-day">
@@ -222,7 +197,8 @@
           </div>
           <figure class="swd-real"><img data-i18n-attr="alt:swd.a.chart" alt="In the app: focus time for each of the last seven days, and the apps and sites used most." class="h-light" src="/img/studywatch/sw-chart-light.jpg" width="1200" height="435" loading="lazy"><img data-i18n-attr="alt:swd.a.chart" alt="In the app: focus time for each of the last seven days, and the apps and sites used most." class="h-dark" src="/img/studywatch/sw-chart-dark.jpg" width="1200" height="435" loading="lazy"><figcaption><span data-i18n="swd.inapp3">In the app</span></figcaption></figure>
         </div>
-      </div>
+        </div>
+      
     </section>
 
     <section class="swd-end">
@@ -261,6 +237,7 @@
     <p class="copyright" data-i18n="t.1d0a6ee1">© 2026 Bazinet.net</p>
   </footer>
   <script src="/studywatch-demo.js"></script>
+  <script src="/studywatch-engine.js"></script>
   <script src="/studywatch.js"></script>
 </body>
 </html>
