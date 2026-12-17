@@ -955,6 +955,12 @@
       "studywatch.html"
     ]
   },
+  "swd.a.lock2": {
+    "en": "In the app: exam mode until 18 h 30. Only the six-digit recovery code ends it early.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "swd.a.pauses": {
     "en": "Break settings: study 60 minutes, break 15 minutes.",
     "pages": [
@@ -963,6 +969,36 @@
   },
   "swd.a.ring": {
     "en": "In the app: 42 minutes until a 15-minute break, with the meal pause button.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.cc0": {
+    "en": "Explain the chain rule with an example",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.cc1": {
+    "en": "Best Fortnite build for ranked?",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.cc2": {
+    "en": "Help me debug my React app, npm run build fails",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.cc3": {
+    "en": "Tell me a joke",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.chatt": {
+    "en": "AI chat",
     "pages": [
       "studywatch.html"
     ]
@@ -1017,6 +1053,12 @@
   },
   "swd.chip8": {
     "en": "open.spotify.com",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.cph": {
+    "en": "Write a message",
     "pages": [
       "studywatch.html"
     ]
@@ -1147,6 +1189,12 @@
       "studywatch.html"
     ]
   },
+  "swd.goal2": {
+    "en": "Studying for: calculus exam",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "swd.goalv": {
     "en": "calculus exam",
     "pages": [
@@ -1165,6 +1213,42 @@
       "studywatch.html"
     ]
   },
+  "swd.how1": {
+    "en": "The chat’s title and the conversation on screen are read on your Mac.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.how2": {
+    "en": "About your courses or your goal: it stays open.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.how3": {
+    "en": "Games, videos or code: reminders, then the chat is left for a new one.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.how4": {
+    "en": "Nothing to do with school: a reminder. In exam mode, it closes.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.how5": {
+    "en": "AI coding agents are stopped while you study.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.howk": {
+    "en": "How a chat is judged",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "swd.inapp": {
     "en": "In the app",
     "pages": [
@@ -1178,6 +1262,12 @@
     ]
   },
   "swd.inapp3": {
+    "en": "In the app",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.inapp4": {
     "en": "In the app",
     "pages": [
       "studywatch.html"
@@ -1202,7 +1292,7 @@
     ]
   },
   "swd.more": {
-    "en": "Three things to try",
+    "en": "Five things to try",
     "pages": [
       "studywatch.html"
     ]
@@ -1243,6 +1333,18 @@
       "studywatch.html"
     ]
   },
+  "swd.p4h": {
+    "en": "An AI chat that sticks to your courses.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.p5h": {
+    "en": "Exam mode is on until 18 h 30. Get out of it.",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "swd.ph": {
     "en": "Type a site or a search",
     "pages": [
@@ -1263,6 +1365,12 @@
   },
   "swd.replay": {
     "en": "Replay the day",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.send": {
+    "en": "Send",
     "pages": [
       "studywatch.html"
     ]
@@ -1291,8 +1399,68 @@
       "studywatch.html"
     ]
   },
+  "swd.t4": {
+    "en": "AI chats",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.t5": {
+    "en": "Try to cheat",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.try": {
+    "en": "Try",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "swd.unlock": {
     "en": "Unlock",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x0": {
+    "en": "Quit from the menu bar",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x1": {
+    "en": "Force quit (⌥⌘Esc)",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x2": {
+    "en": "Open Activity Monitor",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x3": {
+    "en": "kill -9 in the Terminal",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x4": {
+    "en": "Change the settings",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x5": {
+    "en": "Delete the lock file",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
+  "swd.x6": {
+    "en": "Restart the Mac",
     "pages": [
       "studywatch.html"
     ]
