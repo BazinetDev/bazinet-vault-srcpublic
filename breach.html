@@ -30,7 +30,7 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="/" class="topbar-brand" aria-label="Bazinet home">
+      <a href="/" class="topbar-brand" aria-label="Bazinet home" data-i18n-attr="aria-label:t.310cba96">
         <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8aa2ff"/><stop offset="1" stop-color="#4f6bf0"/></linearGradient></defs><path d="M24 3 6 10v12c0 11 7.7 18.6 18 23 10.3-4.4 18-12 18-23V10L24 3Z" fill="url(#tg)"/><path d="M24 15 31 23 24 31 17 23Z" fill="#0f1320"/><path d="M24 15 31 23 24 23Z" fill="#0f1320" opacity=".5"/></svg>
         <span class="brand-text">Bazinet</span>
       </a>
@@ -42,7 +42,7 @@
         <a href="/blog/" class="nav-hide" data-blog data-i18n="nav.blog">Blog</a>
         <a href="/support" class="nav-help" data-i18n-attr="aria-label:nav.support,title:nav.support" aria-label="Support" title="Support"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17h.01"/></svg><span data-i18n="nav.support">Support</span></a>
         <button class="lang-toggle" type="button" data-lang-toggle>FR</button>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme" data-i18n-attr="aria-label:t.7cb3d58c,title:t.9b0eaf14">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.3 6.3 0 0 0 10.5 10.5Z"/></svg>
         </button>
@@ -54,65 +54,69 @@
   </header>
 
   <main class="wrap">
-    <section class="gen-page" style="">
+    <section class="gen-page">
       <span class="eyebrow" data-i18n="t.6dff9418">Privacy-first breach check</span>
-      <h1 class="hero-title" style="" data-i18n="t.60eb52b4">Has your password leaked?</h1>
-      <p class="muted" style=""><span><span data-i18n="t.aed331a1">Check a password against billions of records from
+      <h1 class="hero-title" data-i18n="t.60eb52b4">Has your password leaked?</h1>
+      <p class="muted"><span><span data-i18n="t.aed331a1">Check a password against billions of records from
         real data breaches. Thanks to</span></span> <strong><span><span data-i18n="t.9d1afc1f">k-anonymity</span></span></strong><span><span data-i18n="t.c6faab68">, your password never leaves your browser —
         we only ever see the first five characters of its hash.</span></span></p>
-      <p id="signed-as" class="hint hidden" style=""></p>
+      <p id="signed-as" class="hint hidden"></p>
     </section>
 
     
-    <div class="tabs" id="breach-tabs" style="">
+    <div class="tabs" id="breach-tabs">
       <button class="tab active" data-tab="one" type="button" data-i18n="t.f768ea10">Check one password</button>
       <button class="tab" data-tab="vault" type="button" data-i18n="t.851f6996">Scan my saved passwords</button>
     </div>
 
     
-    <section id="pane-one" class="card breach-pane" style="">
+    <section id="pane-one" class="card breach-pane">
       <form id="single-form" class="panel" autocomplete="off">
         <label><span data-i18n="t.0bfccafd">Password to check</span>
           <div class="pw-row">
-            <input id="single-pw" type="password" placeholder="Type or paste a password" maxlength="128" autocomplete="off"/>
-            <button id="single-toggle" class="ghost" type="button" aria-label="Show password" data-i18n="t.d97d1ee3">Show</button>
+            <input id="single-pw" type="password" placeholder="Type or paste a password" maxlength="128" autocomplete="off" data-i18n-attr="placeholder:t.0d383d1c"/>
+            <button id="single-toggle" class="ghost" type="button" aria-label="Show password" data-i18n="t.d97d1ee3" data-i18n-attr="aria-label:t.044b852f">Show</button>
           </div>
         </label>
         <p class="hint" data-i18n="t.dfcb0df0">Hashed on your device — only a 5-character prefix is ever sent. Nothing is stored.</p>
-        <button id="single-check" class="primary" type="submit" style="" data-i18n="t.b1ac2122">Check this password</button>
+        <button id="single-check" class="primary" type="submit" data-i18n="t.b1ac2122">Check this password</button>
         <p id="single-error" class="error" role="alert"></p>
       </form>
       <div id="single-result" class="breach-result hidden"></div>
     </section>
 
     
-    <section id="pane-vault" class="card breach-pane hidden" style="">
-      <p class="muted" style=""><span><span data-i18n="t.4b5e84be">Check</span></span> <strong><span><span data-i18n="t.0f393fb6">every password saved in your vault</span></span></strong> <span><span data-i18n="t.33ce3192">at once.
+    <section id="pane-vault" class="card breach-pane hidden">
+      <p class="muted"><span><span data-i18n="t.4b5e84be">Check</span></span> <strong><span><span data-i18n="t.0f393fb6">every password saved in your vault</span></span></strong> <span><span data-i18n="t.33ce3192">at once.
         Your vault is unlocked and decrypted right here in your browser — your master password and entries
         never reach our servers.</span></span></p>
-      <form id="scan-form" class="panel" autocomplete="off" style="">
+      <form id="scan-form" class="panel" autocomplete="off">
         <label><span data-i18n="t.33acdbd6">Master password</span>
-          <input id="scan-pw" type="password" placeholder="Your vault master password" autocomplete="current-password"/>
+          <input id="scan-pw" type="password" placeholder="Your vault master password" autocomplete="current-password" data-i18n-attr="placeholder:t.531e994a"/>
         </label>
         <label class="chk agree-row">
           <input id="scan-include-names" type="checkbox" checked="checked"/>
           <span data-i18n="t.d3f0ab15">Include affected entry names in my emailed report (never passwords).</span>
         </label>
-        <button id="scan-run" class="primary" type="submit" style="" data-i18n="t.52d11d6d">Scan my vault</button>
+        <button id="scan-run" class="primary" type="submit" data-i18n="t.52d11d6d">Scan my vault</button>
         <p id="scan-error" class="error" role="alert"></p>
       </form>
-      <div id="scan-progress" class="hint hidden" style=""></div>
-      <div id="scan-result" class="hidden" style=""></div>
+      <div id="scan-progress" class="hint hidden"></div>
+      <div id="scan-result" class="hidden"></div>
     </section>
 
-    <p class="hint center" style="" data-i18n="t.ccdb608e">A free Bazinet account is required (it
+    <p class="hint center breach-foot" data-i18n="t.ccdb608e">A free Bazinet account is required (it
       keeps this service from being abused and lets us email your report). You'll be asked to sign in when you
       run a check.</p>
 
     <footer class="site-footer">
       <nav class="foot-links">
-        <a href="/vault" data-i18n="t.70f8bb9a">Home</a><span>·</span>
-        <a href="/app" data-i18n="nav.openVault">Open app</a><span>·</span>
+        <a href="/horaire" data-i18n="t.fe3af23b">Horaire CVM</a><span>·</span>
+        <a href="/vault" data-i18n="nav.vault">Vault</a><span>·</span>
+        <a href="/valorant" data-i18n="nav.aim">Aim Trainer</a><span>·</span>
+        <a href="/studywatch" translate="no">StudyWatch</a><span>·</span>
+        <a href="/generator" data-i18n="nav.generator">Generator</a><span>·</span>
+        <a href="/breach" data-i18n="nav.breach">Breach check</a><span>·</span>
         <a href="/blog/" data-blog data-i18n="nav.blog">Blog</a><span data-blog>·</span>
         <a href="/about" data-i18n="nav.about">About</a><span>·</span>
         <a href="/extension" data-i18n="nav.extension">Extension</a><span>·</span>
@@ -124,7 +128,8 @@
         <a href="/support" data-i18n="nav.support">Support</a><span>·</span>
         <a href="mailto:support@bazinet.net" data-i18n="nav.contact">Contact</a>
       </nav>
-      <p class="copyright" data-i18n="t.696e631c">© 2026 Bazinet.net · Breach data via Have I Been Pwned (k-anonymity)</p>
+      <p class="copyright" data-i18n="t.1d0a6ee1">© 2026 Bazinet.net</p>
+      <p class="foot-note" data-i18n="t.38ec56ea">Breach data comes from Have I Been Pwned, using k-anonymity.</p>
     </footer>
   </main>
 

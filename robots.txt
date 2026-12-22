@@ -4,12 +4,15 @@ Allow: /fr$
 Allow: /vault
 Allow: /horaire
 Allow: /valorant
+Allow: /studywatch
 Allow: /blog/
 Allow: /extension
 Allow: /generator
 Allow: /breach
 Allow: /download
 Allow: /about
+Allow: /changelog
+Allow: /security
 Allow: /support
 Allow: /privacy
 Allow: /terms

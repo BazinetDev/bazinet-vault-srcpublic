@@ -20,13 +20,13 @@
 </head>
 <body>
   <button class="lang-toggle app-lang-toggle" type="button" data-lang-toggle>FR</button>
-  <button class="theme-toggle app-theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme">
+  <button class="theme-toggle app-theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme" data-i18n-attr="aria-label:t.7cb3d58c,title:t.9b0eaf14">
     <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
     <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.3 6.3 0 0 0 10.5 10.5Z"/></svg>
   </button>
   <main class="wrap">
     <h1 class="brand">
-      <a href="/vault" class="brand-link" aria-label="Bazinet Vault home">
+      <a href="/vault" class="brand-link" aria-label="Bazinet Vault home" data-i18n-attr="aria-label:t.15201db3">
         <svg class="logo" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" focusable="false">
           <defs>
             <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
@@ -68,7 +68,7 @@
         <div class="pp-row">
           <button id="btn-gen-passphrase" class="primary small" type="button" data-i18n="setup.generate">Generate a passphrase</button>
           <label class="pp-words"><span data-i18n="t.d26d55c7">Words</span>
-            <select id="pp-word-count" aria-label="Number of words">
+            <select id="pp-word-count" aria-label="Number of words" data-i18n-attr="aria-label:t.cea9ee41">
               <option value="5">5</option>
               <option value="6" selected="selected">6</option>
               <option value="7">7</option>
@@ -88,7 +88,7 @@
       </div>
 
       <form id="panel-setup" autocomplete="off" style="">
-        <label><span data-i18n="t.33acdbd6">Master password</span><input id="setup-password" type="password" autocomplete="new-password" placeholder="A passphrase, or something long and unpredictable" required/></label>
+        <label><span data-i18n="t.33acdbd6">Master password</span><input id="setup-password" type="password" autocomplete="new-password" placeholder="A passphrase, or something long and unpredictable" required data-i18n-attr="placeholder:t.76b94461"/></label>
         <div class="meter" id="setup-strength"><div class="bar"></div><span class="label"></span><p class="meter-detail" role="status"></p></div>
         <label><span data-i18n="t.6884bdb5">Confirm master password</span><input id="setup-password2" type="password" autocomplete="new-password" required/></label>
         <label class="chk agree-row"><input id="setup-ack" type="checkbox" required/>
@@ -143,7 +143,7 @@
 
     
     <section id="screen-vault" class="screen vault-shell hidden">
-      <aside class="vault-side" aria-label="Vault navigation">
+      <aside class="vault-side" aria-label="Vault navigation" data-i18n-attr="aria-label:t.58141bec">
         <nav class="side-nav">
           <p class="side-label" data-i18n="vx.nav.vault">Vault</p>
           <button class="side-link is-active" type="button" data-view="entries" data-filter="all">
@@ -222,14 +222,14 @@
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
             <span class="head-btn-txt" data-i18n="vx.lock">Lock</span>
           </button>
-          <button id="btn-settings" class="icon-btn" type="button" aria-label="Vault settings" title="Vault settings">
+          <button id="btn-settings" class="icon-btn" type="button" aria-label="Vault settings" title="Vault settings" data-i18n-attr="aria-label:t.c3ecbc85,title:t.c3ecbc85">
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
               <circle cx="12" cy="12" r="3.2"/>
               <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.7 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 3.6h.06A1.7 1.7 0 0 0 10.1 2V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15.1 4.7a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.3 9.1v.06A1.7 1.7 0 0 0 21 10.2h-1a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1z"/>
             </svg>
           </button>
           <div class="menu-wrap">
-            <button id="btn-menu" class="icon-btn" type="button" aria-label="Account menu" aria-haspopup="true" title="Account">
+            <button id="btn-menu" class="icon-btn" type="button" aria-label="Account menu" aria-haspopup="true" title="Account" data-i18n-attr="aria-label:t.60f5a30c,title:t.85dfa32c">
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8.5" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
             </button>
             
@@ -283,7 +283,7 @@
               <span data-i18n="ext.notice.body">The browser extension autofills saved logins, captures new ones, and generates passwords inline — your vault key never leaves its background worker.</span>
             </span>
             <a class="ext-notice-cta" href="/extension" data-i18n="ext.notice.cta">Get the extension</a>
-            <button id="ext-notice-x" class="ext-notice-x" type="button" aria-label="Dismiss"><svg class="bz-ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            <button id="ext-notice-x" class="ext-notice-x" type="button" aria-label="Dismiss" data-i18n-attr="aria-label:t.70afe9ef"><svg class="bz-ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
           </div>
 
           <p id="family-note" class="family-note hidden" role="status"></p>
@@ -318,7 +318,7 @@
             </div>
             <div id="alias-main" class="hidden">
               <form id="alias-create-form" class="alias-create">
-                <input id="alias-label" type="text" placeholder="Label (optional, e.g. Shopping)" maxlength="60"/>
+                <input id="alias-label" type="text" placeholder="Label (optional, e.g. Shopping)" maxlength="60" data-i18n-attr="placeholder:t.929cde25"/>
                 <button class="primary small" type="submit" data-i18n="t.14186c33">Create alias</button>
               </form>
               <p id="alias-error" class="error" role="alert"></p>
@@ -342,8 +342,8 @@
     <footer class="site-footer is-plain">
       <nav class="foot-links">
         <a href="/vault" data-i18n="t.70f8bb9a">Home</a><span>·</span>
-        <a href="/terms.html" target="_blank" rel="noopener" data-i18n="nav.terms">Terms</a><span>·</span>
-        <a href="/privacy.html" target="_blank" rel="noopener" data-i18n="nav.privacy">Privacy</a><span>·</span>
+        <a href="/terms" target="_blank" rel="noopener" data-i18n="nav.terms">Terms</a><span>·</span>
+        <a href="/privacy" target="_blank" rel="noopener" data-i18n="nav.privacy">Privacy</a><span>·</span>
         <a href="/support" data-i18n="nav.support">Support</a><span>·</span>
         <a href="mailto:support@bazinet.net" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -365,14 +365,14 @@
         <button class="tab" type="button" data-type="ssh" data-i18n="t.aab2dc75">SSH key</button>
         <button class="tab" type="button" data-type="apikey" data-i18n="t.cf678cab">API key</button>
       </div>
-      <input id="item-name" type="text" placeholder="Name" maxlength="30" required/>
+      <input id="item-name" type="text" placeholder="Name" maxlength="30" required data-i18n-attr="placeholder:t.709a2322"/>
       <div id="login-fields">
-      <input id="item-username" type="text" placeholder="Username" maxlength="200" autocomplete="off"/>
+      <input id="item-username" type="text" placeholder="Username" maxlength="200" autocomplete="off" data-i18n-attr="placeholder:t.84c29015"/>
       <input id="item-email" type="email" placeholder="email@example.com" maxlength="200" autocomplete="off"/>
       <label><span data-i18n="t.8be3c943">Password</span>
         <div class="pw-row">
-          <input id="item-password" type="password" placeholder="Password" maxlength="128"/>
-          <button id="btn-toggle-pass" class="ghost" type="button" aria-label="Show password" data-i18n="t.d97d1ee3">Show</button>
+          <input id="item-password" type="password" placeholder="Password" maxlength="128" data-i18n-attr="placeholder:t.8be3c943"/>
+          <button id="btn-toggle-pass" class="ghost" type="button" aria-label="Show password" data-i18n="t.d97d1ee3" data-i18n-attr="aria-label:t.044b852f">Show</button>
           <button id="btn-gen" class="ghost" type="button" data-i18n="t.fc45f9b7">Generate</button>
         </div>
       </label>
@@ -392,12 +392,12 @@
         </div>
       </details>
       <input id="item-url" type="text" placeholder="https://example.com" maxlength="200"/>
-      <textarea id="item-notes" placeholder="Notes (optional)" rows="2" maxlength="300"></textarea>
+      <textarea id="item-notes" placeholder="Notes (optional)" rows="2" maxlength="300" data-i18n-attr="placeholder:t.4d56ca9b"></textarea>
 
       
       <div id="totp-block">
         <label id="totp-field-wrap"><span data-i18n="t.91df4eec">Authenticator (2FA)</span> <span class="plan-badge pro">PRO</span>
-          <input id="item-totp" type="text" placeholder="otpauth://… link or secret key" maxlength="512" autocomplete="off"/>
+          <input id="item-totp" type="text" placeholder="otpauth://… link or secret key" maxlength="512" autocomplete="off" data-i18n-attr="placeholder:t.62641793"/>
         </label>
         <p class="hint" id="totp-hint"><span data-i18n="t.e463767f">Paste the site's 2FA setup key (or its</span> <code><span data-i18n="t.e44ca220">otpauth://</span></code> <span data-i18n="t.33f57cd7">link) and Bazinet will generate the 6-digit codes for you — on this device only.</span></p>
         <div id="totp-upsell" class="totp-upsell hidden">
@@ -409,29 +409,29 @@
 
       <div id="identity-fields" class="hidden">
         <p class="field-group-label" data-i18n="t.40f07323">Personal</p>
-        <input id="id-full-name" type="text" placeholder="Full name" maxlength="100" autocomplete="off"/>
-        <input id="id-email" type="email" placeholder="Email" maxlength="200" autocomplete="off"/>
-        <input id="id-phone" type="tel" placeholder="Phone" maxlength="30" autocomplete="off"/>
-        <input id="id-company" type="text" placeholder="Company" maxlength="100" autocomplete="off"/>
-        <input id="id-dob" type="text" placeholder="Date of birth (e.g. 1990-01-15)" maxlength="20" autocomplete="off"/>
+        <input id="id-full-name" type="text" placeholder="Full name" maxlength="100" autocomplete="off" data-i18n-attr="placeholder:t.eeb69208"/>
+        <input id="id-email" type="email" placeholder="Email" maxlength="200" autocomplete="off" data-i18n-attr="placeholder:t.84add5b2"/>
+        <input id="id-phone" type="tel" placeholder="Phone" maxlength="30" autocomplete="off" data-i18n-attr="placeholder:t.77064d52"/>
+        <input id="id-company" type="text" placeholder="Company" maxlength="100" autocomplete="off" data-i18n-attr="placeholder:t.7a199499"/>
+        <input id="id-dob" type="text" placeholder="Date of birth (e.g. 1990-01-15)" maxlength="20" autocomplete="off" data-i18n-attr="placeholder:t.99e5c137"/>
         <p class="field-group-label" data-i18n="t.d70f93df">Address</p>
-        <input id="id-address1" type="text" placeholder="Street address" maxlength="200" autocomplete="off"/>
-        <input id="id-address2" type="text" placeholder="Apt, suite, unit" maxlength="100" autocomplete="off"/>
+        <input id="id-address1" type="text" placeholder="Street address" maxlength="200" autocomplete="off" data-i18n-attr="placeholder:t.497a500a"/>
+        <input id="id-address2" type="text" placeholder="Apt, suite, unit" maxlength="100" autocomplete="off" data-i18n-attr="placeholder:t.f679cb77"/>
         <div class="row-2">
-          <input id="id-city" type="text" placeholder="City" maxlength="100" autocomplete="off"/>
-          <input id="id-state" type="text" placeholder="State / Province" maxlength="100" autocomplete="off"/>
+          <input id="id-city" type="text" placeholder="City" maxlength="100" autocomplete="off" data-i18n-attr="placeholder:t.4271627f"/>
+          <input id="id-state" type="text" placeholder="State / Province" maxlength="100" autocomplete="off" data-i18n-attr="placeholder:t.d9a83a09"/>
         </div>
         <div class="row-2">
-          <input id="id-zip" type="text" placeholder="ZIP / Postal" maxlength="20" autocomplete="off"/>
-          <input id="id-country" type="text" placeholder="Country" maxlength="100" autocomplete="off"/>
+          <input id="id-zip" type="text" placeholder="ZIP / Postal" maxlength="20" autocomplete="off" data-i18n-attr="placeholder:t.e34ab08e"/>
+          <input id="id-country" type="text" placeholder="Country" maxlength="100" autocomplete="off" data-i18n-attr="placeholder:t.d523ebbd"/>
         </div>
-        <textarea id="id-notes" placeholder="Notes (optional)" rows="2" maxlength="300" autocomplete="off"></textarea>
+        <textarea id="id-notes" placeholder="Notes (optional)" rows="2" maxlength="300" autocomplete="off" data-i18n-attr="placeholder:t.4d56ca9b"></textarea>
       </div>
 
       
       <div id="typed-fields" class="typed-fields hidden"></div>
 
-      <textarea id="item-note-body" class="hidden" placeholder="Write your secure note — encrypted on your device." rows="7" maxlength="10000"></textarea>
+      <textarea id="item-note-body" class="hidden" placeholder="Write your secure note — encrypted on your device." rows="7" maxlength="10000" data-i18n-attr="placeholder:t.c68dadff"></textarea>
 
       <label id="item-dest-row" class="hidden"><span data-i18n="t.4c978856">Save in</span>
         <select id="item-dest">
@@ -474,7 +474,7 @@
       <ul id="em-grantor-list" class="em-list"></ul>
       <form id="em-add-form" class="em-add hidden">
         <input id="em-email" type="email" placeholder="contact@email.com" autocomplete="off"/>
-        <select id="em-wait" aria-label="Waiting period">
+        <select id="em-wait" aria-label="Waiting period" data-i18n-attr="aria-label:t.5f850231">
           <option value="1" data-i18n="t.2d8a6f7c">1 day</option><option value="3" data-i18n="t.09ad9df4">3 days</option>
           <option value="7" selected="selected" data-i18n="t.0a8dd6ad">7 days</option><option value="14" data-i18n="t.176e595a">14 days</option><option value="30" data-i18n="t.7d4278a8">30 days</option>
         </select>
@@ -664,13 +664,13 @@
     <div class="card dialog settings-dialog" role="dialog" aria-modal="true" aria-labelledby="set-title">
       <header class="set-head">
         <h2 id="set-title" data-i18n="set.title">Vault settings</h2>
-        <button id="set-close" class="icon-btn" type="button" aria-label="Close settings">
+        <button id="set-close" class="icon-btn" type="button" aria-label="Close settings" data-i18n-attr="aria-label:t.6bf9c432">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </header>
 
       <div class="set-body">
-        <nav class="set-nav" role="tablist" aria-label="Settings sections">
+        <nav class="set-nav" role="tablist" aria-label="Settings sections" data-i18n-attr="aria-label:t.2e7109bd">
           <button class="set-tab is-active" type="button" role="tab" data-pane="pane-security">
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.9-7 9.5-4.1-1.6-7-5.3-7-9.5V6z"/></svg>
             <span data-i18n="set.security">Security</span>
@@ -822,7 +822,7 @@
       
       <div id="rk-reveal" class="hidden">
         <p class="hint"><strong><span data-i18n="t.776ae93e">This is shown once.</span></strong> <span data-i18n="t.67f1b7bf">Write it down or download it before you close this.</span></p>
-        <pre id="rk-code" class="rk-code" aria-label="Your recovery key"></pre>
+        <pre id="rk-code" class="rk-code" aria-label="Your recovery key" data-i18n-attr="aria-label:t.f2bf9602"></pre>
         <label class="field rk-ack">
           <input id="rk-ack" type="checkbox"/>
           <span data-i18n="t.1def0aa6">I have saved this recovery key somewhere safe.</span>

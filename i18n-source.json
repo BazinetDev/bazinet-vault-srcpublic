@@ -360,9 +360,19 @@
   "nav.breach": {
     "en": "Breach check",
     "pages": [
+      "about.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
+      "privacy.html",
+      "security.html",
       "studywatch.html",
+      "support.html",
+      "terms.html",
       "vault.html"
     ]
   },
@@ -424,8 +434,7 @@
       "terms.html",
       "valorant.html",
       "vault.html"
-    ],
-    "conflict": true
+    ]
   },
   "nav.extension": {
     "en": "Extension",
@@ -449,8 +458,19 @@
   "nav.generator": {
     "en": "Generator",
     "pages": [
+      "about.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
+      "generator.html",
+      "horaire.html",
       "index.html",
+      "privacy.html",
+      "security.html",
       "studywatch.html",
+      "support.html",
+      "terms.html",
       "vault.html"
     ]
   },
@@ -458,14 +478,6 @@
     "en": "Products",
     "pages": [
       "horaire.html"
-    ]
-  },
-  "nav.openVault": {
-    "en": "Open app",
-    "pages": [
-      "breach.html",
-      "generator.html",
-      "vault.html"
     ]
   },
   "nav.privacy": {
@@ -1444,6 +1456,13 @@
       "horaire.html"
     ]
   },
+  "t.044b852f": {
+    "en": "Show password",
+    "pages": [
+      "app.html",
+      "breach.html"
+    ]
+  },
   "t.046dacd3": {
     "en": "It runs on every site",
     "pages": [
@@ -1706,6 +1725,12 @@
       "app.html"
     ]
   },
+  "t.0d383d1c": {
+    "en": "Type or paste a password",
+    "pages": [
+      "breach.html"
+    ]
+  },
   "t.0da0e4f8": {
     "en": "Family vault",
     "pages": [
@@ -1878,6 +1903,12 @@
     "en": "Edit profile",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.15201db3": {
+    "en": "Bazinet Vault home",
+    "pages": [
+      "app.html"
     ]
   },
   "t.1526a17e": {
@@ -2119,11 +2150,20 @@
   "t.1d0a6ee1": {
     "en": "© 2026 Bazinet.net",
     "pages": [
+      "about.html",
       "app.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
       "generator.html",
+      "horaire.html",
       "index.html",
+      "privacy.html",
+      "security.html",
       "studywatch.html",
       "support.html",
+      "terms.html",
       "vault.html"
     ]
   },
@@ -2211,6 +2251,12 @@
     "en": "Stopped, first bullet on target",
     "pages": [
       "valorant.html"
+    ]
+  },
+  "t.20562af4": {
+    "en": "Breach check interface showing password security scan results",
+    "pages": [
+      "vault.html"
     ]
   },
   "t.20d0ec72": {
@@ -2572,10 +2618,22 @@
       "valorant.html"
     ]
   },
+  "t.2e7109bd": {
+    "en": "Settings sections",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.2e837b38": {
     "en": "Check my connection",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.2ec04616": {
+    "en": "It closes distracting sites and apps during a study session. Free, with your Bazinet account, and it updates itself.",
+    "pages": [
+      "download.html"
     ]
   },
   "t.2ef172ce": {
@@ -2639,6 +2697,27 @@
     "en": "Pairing code",
     "pages": [
       "account.html"
+    ]
+  },
+  "t.310cba96": {
+    "en": "Bazinet home",
+    "pages": [
+      "about.html",
+      "account.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
+      "generator.html",
+      "horaire.html",
+      "index.html",
+      "mission.html",
+      "privacy.html",
+      "security.html",
+      "studywatch.html",
+      "support.html",
+      "terms.html",
+      "vault.html"
     ]
   },
   "t.31b8b1d0": {
@@ -2818,6 +2897,12 @@
       "horaire.html"
     ]
   },
+  "t.38ec56ea": {
+    "en": "Breach data comes from Have I Been Pwned, using k-anonymity.",
+    "pages": [
+      "breach.html"
+    ]
+  },
   "t.3987aa72": {
     "en": "Headshot %",
     "pages": [
@@ -2989,6 +3074,12 @@
       "horaire.html"
     ]
   },
+  "t.41addac0": {
+    "en": "At least 10 characters",
+    "pages": [
+      "account.html"
+    ]
+  },
   "t.41def7a0": {
     "en": "Appearance",
     "pages": [
@@ -3013,6 +3104,12 @@
     "en": "What happens to your password",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.4271627f": {
+    "en": "City",
+    "pages": [
+      "app.html"
     ]
   },
   "t.430a3383": {
@@ -3080,6 +3177,12 @@
     "en": "New in LÉA",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.45d0f11c": {
+    "en": "Study without distractions",
+    "pages": [
+      "account.html"
     ]
   },
   "t.45e16301": {
@@ -3195,6 +3298,12 @@
     "en": "Horaire CVM · made for Cégep du Vieux Montréal",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.497a500a": {
+    "en": "Street address",
+    "pages": [
+      "app.html"
     ]
   },
   "t.49a164ae": {
@@ -3333,10 +3442,34 @@
       "app.html"
     ]
   },
+  "t.4d56ca9b": {
+    "en": "Notes (optional)",
+    "pages": [
+      "app.html"
+    ]
+  },
+  "t.4d7280c4": {
+    "en": "— a free Mac app that closes distractions while you study.",
+    "pages": [
+      "about.html"
+    ]
+  },
   "t.4de3cf93": {
     "en": "The app bundles an optional",
     "pages": [
       "valorant.html"
+    ]
+  },
+  "t.4dffdb63": {
+    "en": "StudyWatch, for when you study",
+    "pages": [
+      "download.html"
+    ]
+  },
+  "t.4e1bd054": {
+    "en": "Zero-knowledge encryption diagram showing master password to vault key to encrypted entries",
+    "pages": [
+      "vault.html"
     ]
   },
   "t.4e21a124": {
@@ -3492,6 +3625,12 @@
       "breach.html"
     ]
   },
+  "t.531e994a": {
+    "en": "Your vault master password",
+    "pages": [
+      "breach.html"
+    ]
+  },
   "t.534df97a": {
     "en": "Grades and absences from LÉA",
     "pages": [
@@ -3592,6 +3731,12 @@
     "en": "No. You can enable the keyless \"live client view,\" which analyzes your matches by reading your own logged-in client session — no production key required. A Riot API key is supported too.",
     "pages": [
       "valorant.html"
+    ]
+  },
+  "t.58141bec": {
+    "en": "Vault navigation",
+    "pages": [
+      "app.html"
     ]
   },
   "t.581d843a": {
@@ -3741,6 +3886,12 @@
       "index.html"
     ]
   },
+  "t.5f850231": {
+    "en": "Waiting period",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.602522e5": {
     "en": "Your schedule is encrypted on your device first. We store it; we can’t read it.",
     "pages": [
@@ -3762,6 +3913,7 @@
   "t.60f5a30c": {
     "en": "Account menu",
     "pages": [
+      "app.html",
       "horaire.html"
     ]
   },
@@ -3787,6 +3939,12 @@
     "en": "Enter your email and we'll send a reset link. Your vault stays safe — the master password is separate and never affected.",
     "pages": [
       "account.html"
+    ]
+  },
+  "t.62641793": {
+    "en": "otpauth://… link or secret key",
+    "pages": [
+      "app.html"
     ]
   },
   "t.62ca9244": {
@@ -3880,22 +4038,6 @@
       "support.html"
     ]
   },
-  "t.656456f9": {
-    "en": "© 2026 Bazinet.net — All rights reserved.",
-    "pages": [
-      "about.html",
-      "changelog.html",
-      "download.html",
-      "extension.html",
-      "security.html"
-    ]
-  },
-  "t.659087d3": {
-    "en": "Extension",
-    "pages": [
-      "download.html"
-    ]
-  },
   "t.65c821a5": {
     "en": "Live",
     "pages": [
@@ -3980,12 +4122,6 @@
       "support.html"
     ]
   },
-  "t.696e631c": {
-    "en": "© 2026 Bazinet.net · Breach data via Have I Been Pwned (k-anonymity)",
-    "pages": [
-      "breach.html"
-    ]
-  },
   "t.6988b16a": {
     "en": "Reconnect",
     "pages": [
@@ -4051,6 +4187,12 @@
     "pages": [
       "app.html",
       "generator.html"
+    ]
+  },
+  "t.6bf9c432": {
+    "en": "Close settings",
+    "pages": [
+      "app.html"
     ]
   },
   "t.6c11ee5c": {
@@ -4175,6 +4317,12 @@
       "vault.html"
     ]
   },
+  "t.70afe9ef": {
+    "en": "Dismiss",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.70d220c3": {
     "en": "Requests sent for you",
     "pages": [
@@ -4184,9 +4332,7 @@
   "t.70f8bb9a": {
     "en": "Home",
     "pages": [
-      "app.html",
-      "breach.html",
-      "generator.html"
+      "app.html"
     ]
   },
   "t.7113a8db": {
@@ -4337,10 +4483,22 @@
       "download.html"
     ]
   },
+  "t.76b94461": {
+    "en": "A passphrase, or something long and unpredictable",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.76fc2f25": {
     "en": "Works everywhere",
     "pages": [
       "vault.html"
+    ]
+  },
+  "t.77064d52": {
+    "en": "Phone",
+    "pages": [
+      "app.html"
     ]
   },
   "t.77488bf0": {
@@ -4448,6 +4606,18 @@
       "index.html"
     ]
   },
+  "t.7a199499": {
+    "en": "Company",
+    "pages": [
+      "app.html"
+    ]
+  },
+  "t.7a1f870c": {
+    "en": "Chrome's confirmation dialog, with an Add extension button",
+    "pages": [
+      "extension.html"
+    ]
+  },
   "t.7ab94b08": {
     "en": "Loading the survey…",
     "pages": [
@@ -4516,6 +4686,28 @@
       "valorant.html"
     ]
   },
+  "t.7cb3d58c": {
+    "en": "Toggle light or dark mode",
+    "pages": [
+      "about.html",
+      "account.html",
+      "app.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
+      "generator.html",
+      "horaire.html",
+      "index.html",
+      "mission.html",
+      "privacy.html",
+      "security.html",
+      "studywatch.html",
+      "support.html",
+      "terms.html",
+      "vault.html"
+    ]
+  },
   "t.7d20d248": {
     "en": "Built on technology trusted around the world",
     "pages": [
@@ -4551,6 +4743,12 @@
     "en": "Active sessions & devices",
     "pages": [
       "account.html"
+    ]
+  },
+  "t.7de5d5e1": {
+    "en": "Password entry dialog with built-in generator and strength meter",
+    "pages": [
+      "vault.html"
     ]
   },
   "t.7e5a975b": {
@@ -4630,6 +4828,12 @@
     "en": "Signed auto-updates",
     "pages": [
       "download.html"
+    ]
+  },
+  "t.813e2dda": {
+    "en": "Bazinet Vault app — a list of encrypted password entries",
+    "pages": [
+      "vault.html"
     ]
   },
   "t.81aaa1d3": {
@@ -4745,6 +4949,7 @@
     "en": "Email",
     "pages": [
       "account.html",
+      "app.html",
       "extension.html",
       "support.html"
     ]
@@ -4752,6 +4957,7 @@
   "t.84c29015": {
     "en": "Username",
     "pages": [
+      "app.html",
       "vault.html"
     ]
   },
@@ -4783,6 +4989,7 @@
     "en": "Account",
     "pages": [
       "account.html",
+      "app.html",
       "horaire.html"
     ]
   },
@@ -5116,10 +5323,10 @@
       "app.html"
     ]
   },
-  "t.923b4fe8": {
-    "en": "Questions about either product, billing or your account.",
+  "t.929cde25": {
+    "en": "Label (optional, e.g. Shopping)",
     "pages": [
-      "account.html"
+      "app.html"
     ]
   },
   "t.92f06d01": {
@@ -5226,6 +5433,12 @@
       "horaire.html"
     ]
   },
+  "t.97548ca5": {
+    "en": "Questions about a product, billing or your account.",
+    "pages": [
+      "account.html"
+    ]
+  },
   "t.97729b41": {
     "en": "Omnivox password",
     "pages": [
@@ -5317,6 +5530,12 @@
       "valorant.html"
     ]
   },
+  "t.99e5c137": {
+    "en": "Date of birth (e.g. 1990-01-15)",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.9a1fc173": {
     "en": "Questions",
     "pages": [
@@ -5352,6 +5571,28 @@
     "en": "10-minute auto-lock",
     "pages": [
       "extension.html"
+    ]
+  },
+  "t.9b0eaf14": {
+    "en": "Toggle theme",
+    "pages": [
+      "about.html",
+      "account.html",
+      "app.html",
+      "breach.html",
+      "changelog.html",
+      "download.html",
+      "extension.html",
+      "generator.html",
+      "horaire.html",
+      "index.html",
+      "mission.html",
+      "privacy.html",
+      "security.html",
+      "studywatch.html",
+      "support.html",
+      "terms.html",
+      "vault.html"
     ]
   },
   "t.9b3b395b": {
@@ -5449,6 +5690,12 @@
     "en": "Bank",
     "pages": [
       "app.html"
+    ]
+  },
+  "t.9ee9df4f": {
+    "en": "Bazinet Vault extension autofill menu on a sign-in form",
+    "pages": [
+      "extension.html"
     ]
   },
   "t.a02107c3": {
@@ -5564,6 +5811,12 @@
     "en": "Because a login form can be on any site. It looks for password fields and does nothing else. bazinet.net itself is excluded.",
     "pages": [
       "extension.html"
+    ]
+  },
+  "t.a56aca5f": {
+    "en": "Your Bazinet account signs you in to Horaire CVM, Bazinet Vault, Aim Trainer and StudyWatch.",
+    "pages": [
+      "account.html"
     ]
   },
   "t.a62c1599": {
@@ -6029,6 +6282,12 @@
       "horaire.html"
     ]
   },
+  "t.b5b4c037": {
+    "en": "Mac app · macOS 14 or later, Apple Silicon",
+    "pages": [
+      "download.html"
+    ]
+  },
   "t.b5eb447b": {
     "en": "Auto-lock",
     "pages": [
@@ -6147,6 +6406,12 @@
     "en": "Privacy requests",
     "pages": [
       "support.html"
+    ]
+  },
+  "t.bb16822d": {
+    "en": "See StudyWatch →",
+    "pages": [
+      "account.html"
     ]
   },
   "t.bb5857ac": {
@@ -6315,6 +6580,12 @@
       "horaire.html"
     ]
   },
+  "t.c2960bdf": {
+    "en": "Generate a new password",
+    "pages": [
+      "generator.html"
+    ]
+  },
   "t.c2e88165": {
     "en": "No card, no time limit.",
     "pages": [
@@ -6350,6 +6621,12 @@
     "pages": [
       "horaire.html",
       "index.html"
+    ]
+  },
+  "t.c3ecbc85": {
+    "en": "Vault settings",
+    "pages": [
+      "app.html"
     ]
   },
   "t.c41fbd0f": {
@@ -6417,6 +6694,12 @@
     "en": "Chrome installs it and keeps it updated. Edge and Brave install from the same listing.",
     "pages": [
       "extension.html"
+    ]
+  },
+  "t.c68dadff": {
+    "en": "Write your secure note — encrypted on your device.",
+    "pages": [
+      "app.html"
     ]
   },
   "t.c68ef2fc": {
@@ -6596,6 +6879,12 @@
       "vault.html"
     ]
   },
+  "t.cea9ee41": {
+    "en": "Number of words",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.ceea4f51": {
     "en": "Paste a site’s setup key and its six digit code shows under the password, with the seconds left. The codes are made on your device.",
     "pages": [
@@ -6752,6 +7041,12 @@
       "valorant.html"
     ]
   },
+  "t.d3ecad7e": {
+    "en": "Bazinet Vault desktop app window",
+    "pages": [
+      "download.html"
+    ]
+  },
   "t.d3f0ab15": {
     "en": "Include affected entry names in my emailed report (never passwords).",
     "pages": [
@@ -6768,6 +7063,12 @@
     "en": "Choose “Horaire de la session en version abrégée” — the full-format one can't be read.",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.d523ebbd": {
+    "en": "Country",
+    "pages": [
+      "app.html"
     ]
   },
   "t.d56b82dd": {
@@ -6890,6 +7191,12 @@
     "en": "How can we help?",
     "pages": [
       "support.html"
+    ]
+  },
+  "t.d9a83a09": {
+    "en": "State / Province",
+    "pages": [
+      "app.html"
     ]
   },
   "t.d9d447cb": {
@@ -7098,6 +7405,12 @@
       "support.html"
     ]
   },
+  "t.e34ab08e": {
+    "en": "ZIP / Postal",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.e3635514": {
     "en": "Windows 10 and 11 (64-bit). The app updates itself automatically.",
     "pages": [
@@ -7287,6 +7600,12 @@
       "horaire.html"
     ]
   },
+  "t.eb01bf04": {
+    "en": "Examples",
+    "pages": [
+      "studywatch.html"
+    ]
+  },
   "t.eb05dddd": {
     "en": "What support can see",
     "pages": [
@@ -7413,6 +7732,12 @@
       "app.html"
     ]
   },
+  "t.eeb69208": {
+    "en": "Full name",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.eeb843b8": {
     "en": "bazinet.net servers",
     "pages": [
@@ -7505,10 +7830,28 @@
       "account.html"
     ]
   },
+  "t.f2bf9602": {
+    "en": "Your recovery key",
+    "pages": [
+      "app.html"
+    ]
+  },
   "t.f2c33eb3": {
     "en": "Calendar file (.ics)",
     "pages": [
       "horaire.html"
+    ]
+  },
+  "t.f3497919": {
+    "en": "About StudyWatch",
+    "pages": [
+      "download.html"
+    ]
+  },
+  "t.f35d107f": {
+    "en": "A free Mac app that closes distractions while you study.",
+    "pages": [
+      "account.html"
     ]
   },
   "t.f3895993": {
@@ -7578,10 +7921,10 @@
       "generator.html"
     ]
   },
-  "t.f6310d9c": {
-    "en": "Your Bazinet account signs you in to Horaire CVM and Bazinet Vault.",
+  "t.f679cb77": {
+    "en": "Apt, suite, unit",
     "pages": [
-      "account.html"
+      "app.html"
     ]
   },
   "t.f6a88090": {

@@ -16,7 +16,7 @@
 </head>
 <body>
   <button class="lang-toggle app-lang-toggle" type="button" data-lang-toggle>FR</button>
-  <button class="theme-toggle app-theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme">
+  <button class="theme-toggle app-theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark mode" title="Toggle theme" data-i18n-attr="aria-label:t.7cb3d58c,title:t.9b0eaf14">
     <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
     <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.3 6.3 0 0 0 10.5 10.5Z"/></svg>
   </button>
@@ -24,7 +24,7 @@
   
   <main class="wrap" id="preauth">
     <h1 class="brand">
-      <a href="/" class="brand-link" aria-label="Bazinet home">
+      <a href="/" class="brand-link" aria-label="Bazinet home" data-i18n-attr="aria-label:t.310cba96">
         <svg class="logo" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c97ff"/><stop offset="1" stop-color="#4f6bf0"/></linearGradient></defs><path d="M24 3 6 10v12c0 11 7.7 18.6 18 23 10.3-4.4 18-12 18-23V10L24 3Z" fill="url(#lg)"/><circle cx="24" cy="21" r="5" fill="#0f1320"/><rect x="21.6" y="23" width="4.8" height="8" rx="2.4" fill="#0f1320"/></svg>
         <span class="brand-text"><span data-i18n="t.ad15d234">Bazinet&nbsp;Account</span></span>
       </a>
@@ -33,7 +33,7 @@
     <div id="boot" class="bzl-busy is-page" role="status"><div class="bzl-row"><span class="bzl-ico" aria-hidden="true"><span class="bzl-spin"></span></span><span class="bzl-title" data-i18n="t.33ce4174">Loading…</span></div><span class="bzl-track is-indet" aria-hidden="true"><i></i></span></div>
 
     
-    <section id="screen-signup" class="card screen hidden" style="">
+    <section id="screen-signup" class="card screen hidden">
       <div class="tabs">
         <button id="tab-login" class="tab" type="button" data-i18n="t.ada2e9e9">Sign in</button>
         <button id="tab-signup" class="tab active" type="button" data-i18n="t.aaf37447">Create account</button>
@@ -42,7 +42,7 @@
         <label><span data-i18n="t.709a2322">Name</span><input id="su-name" type="text" maxlength="60" autocomplete="name" required/></label>
         <label><span data-i18n="t.84add5b2">Email</span><input id="su-email" type="email" autocomplete="username" required/></label>
         <label><span data-i18n="t.8be3c943">Password</span>
-          <input id="su-pw" type="password" autocomplete="new-password" placeholder="At least 10 characters" required/>
+          <input id="su-pw" type="password" autocomplete="new-password" placeholder="At least 10 characters" required data-i18n-attr="placeholder:t.41addac0"/>
         </label>
         <div class="meter" id="su-strength" aria-hidden="true"><div class="bar"></div><span class="label"></span></div>
         <p class="hint"><span data-i18n="t.1cd5589f">This is your</span> <strong><span data-i18n="t.26d96c9f">account password</span></strong> <span data-i18n="t.8337093e">(for signing in). It's separate from the</span>
@@ -51,9 +51,9 @@
         <label class="chk agree-row"><input id="su-agree" type="checkbox" required/>
           
           <span><span data-i18n="acct.agreePre">I agree to the</span>
-            <a href="/terms.html" target="_blank" rel="noopener"><span data-i18n="nav.terms">Terms</span></a>
+            <a href="/terms" target="_blank" rel="noopener"><span data-i18n="nav.terms">Terms</span></a>
             <span data-i18n="acct.agreeAnd">and</span>
-            <a href="/privacy.html" target="_blank" rel="noopener"><span data-i18n="nav.privacy">Privacy Policy</span></a>.</span></label>
+            <a href="/privacy" target="_blank" rel="noopener"><span data-i18n="nav.privacy">Privacy Policy</span></a>.</span></label>
         
         <p id="su-lang-note" class="hint" data-i18n="acct.termsLangNote">Ces conditions sont aussi
           offertes en français — utilisez le bouton « FR » en haut de la page.</p>
@@ -65,7 +65,7 @@
     </section>
 
     
-    <section id="screen-login" class="card screen hidden" style="">
+    <section id="screen-login" class="card screen hidden">
       <div class="tabs">
         <button id="tab-login2" class="tab active" type="button" data-i18n="t.ada2e9e9">Sign in</button>
         <button id="tab-signup2" class="tab" type="button" data-i18n="t.aaf37447">Create account</button>
@@ -84,12 +84,12 @@
     </section>
 
     
-    <section id="screen-verify" class="card screen hidden" style="">
+    <section id="screen-verify" class="card screen hidden">
       <h2 class="screen-title" data-i18n="t.48faa67c">Check your inbox</h2>
       <p class="muted"><span data-i18n="t.2ab7554f">We sent a 6-digit code to</span> <strong id="vf-email"></strong>.</p>
       <form id="verify-form" autocomplete="off">
         <label><span data-i18n="t.80f2f298">Verification code</span><input id="vf-code" class="code-input" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="000000" required/></label>
-        <button class="primary" type="submit" style="" data-i18n="t.5f21e0f7">Verify &amp; continue</button>
+        <button class="primary" type="submit" data-i18n="t.5f21e0f7">Verify &amp; continue</button>
         <p id="vf-dev" class="dev-hint hidden"></p>
         <p id="vf-error" class="error" role="alert"></p>
       </form>
@@ -98,12 +98,12 @@
     </section>
 
     
-    <section id="screen-2fa" class="card screen hidden" style="">
+    <section id="screen-2fa" class="card screen hidden">
       <h2 class="screen-title" data-i18n="t.b1f9bfea">Two-factor verification</h2>
       <p class="muted" id="tf-hint">Enter the code to finish signing in.</p>
       <form id="twofa-form" autocomplete="off">
         <label><span data-i18n="t.adac6937">Code</span><input id="tf-code" class="code-input" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="000000" required/></label>
-        <button class="primary" type="submit" style="" data-i18n="t.d150d371">Verify &amp; sign in</button>
+        <button class="primary" type="submit" data-i18n="t.d150d371">Verify &amp; sign in</button>
         <p id="tf-dev" class="dev-hint hidden"></p>
         <p id="tf-error" class="error" role="alert"></p>
       </form>
@@ -111,14 +111,14 @@
     </section>
 
     
-    <section id="screen-reset-req" class="card screen hidden" style="">
+    <section id="screen-reset-req" class="card screen hidden">
       <h2 class="screen-title" data-i18n="t.bf8804f0">Reset your password</h2>
       <p class="muted" data-i18n="t.61d08be1">Enter your email and we'll send a reset link. Your vault stays safe — the master
         password is separate and never affected.</p>
       <form id="resetreq-form" autocomplete="off">
         <label><span data-i18n="t.84add5b2">Email</span><input id="rr-email" type="email" autocomplete="username" required/></label>
-        <button class="primary" type="submit" style="" data-i18n="t.b8ec5543">Send reset link</button>
-        <p id="rr-ok" class="hint" style=""></p>
+        <button class="primary" type="submit" data-i18n="t.b8ec5543">Send reset link</button>
+        <p id="rr-ok" class="hint is-ok"></p>
         <p id="rr-dev" class="dev-hint hidden"></p>
         <p id="rr-error" class="error" role="alert"></p>
       </form>
@@ -126,13 +126,13 @@
     </section>
 
     
-    <section id="screen-reset-confirm" class="card screen hidden" style="">
+    <section id="screen-reset-confirm" class="card screen hidden">
       <h2 class="screen-title" data-i18n="t.1e83ae49">Set a new password</h2>
       <form id="resetconf-form" autocomplete="off">
-        <label><span data-i18n="t.d850ee18">New password</span><input id="rc-pw" type="password" autocomplete="new-password" placeholder="At least 10 characters" required/></label>
+        <label><span data-i18n="t.d850ee18">New password</span><input id="rc-pw" type="password" autocomplete="new-password" placeholder="At least 10 characters" required data-i18n-attr="placeholder:t.41addac0"/></label>
         <div class="meter" id="rc-strength" aria-hidden="true"><div class="bar"></div><span class="label"></span></div>
         <label><span data-i18n="t.4a7c565d">Confirm password</span><input id="rc-pw2" type="password" autocomplete="new-password" required/></label>
-        <button class="primary" type="submit" style="" data-i18n="t.350c355e">Update password</button>
+        <button class="primary" type="submit" data-i18n="t.350c355e">Update password</button>
         <p id="rc-error" class="error" role="alert"></p>
       </form>
     </section>
@@ -190,7 +190,7 @@
   
   <div id="shell" class="admin-shell acct-shell hidden">
     <aside class="admin-side">
-      <a href="/" class="admin-brand" aria-label="Bazinet home">
+      <a href="/" class="admin-brand" aria-label="Bazinet home" data-i18n-attr="aria-label:t.310cba96">
         <svg viewBox="0 0 48 48" width="26" height="26" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c97ff"/><stop offset="1" stop-color="#4f6bf0"/></linearGradient></defs><path d="M24 3 6 10v12c0 11 7.7 18.6 18 23 10.3-4.4 18-12 18-23V10L24 3Z" fill="url(#lg2)"/><circle cx="24" cy="21" r="5" fill="#0f1320"/><rect x="21.6" y="23" width="4.8" height="8" rx="2.4" fill="#0f1320"/></svg>
         <span class="brand-text">Bazinet</span><span class="ac-brand-sub" data-i18n="t.85dfa32c">Account</span>
       </a>
@@ -202,6 +202,7 @@
         <span class="ac-nav-label" data-i18n="t.fe0a091f">Products</span>
         <a class="anav" href="/horaire"><svg class="anav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8.5 3v4M15.5 3v4"/></svg><span>Horaire CVM</span><span class="anav-arrow" aria-hidden="true">→</span></a>
         <a class="anav" href="/app"><svg class="anav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="9.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>Bazinet Vault</span><span class="anav-arrow" aria-hidden="true">→</span></a>
+        <a class="anav" href="/studywatch"><svg class="anav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><span>StudyWatch</span><span class="anav-arrow" aria-hidden="true">→</span></a>
         <a class="anav" href="/support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="anav-ico" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17h.01"/></svg><span><span data-i18n="t.2ef172ce">Help and support</span></span><span class="anav-arrow" aria-hidden="true">→</span></a>
       </nav>
       <div class="admin-side-foot">
@@ -221,7 +222,7 @@
       <section id="v-overview" class="adminview">
         <div class="ac-head">
           <h2 class="av-title" data-i18n="t.c42e0ca0">Account overview</h2>
-          <p class="ac-lead" data-i18n="t.f6310d9c">Your Bazinet account signs you in to Horaire CVM and Bazinet Vault.</p>
+          <p class="ac-lead" data-i18n="t.a56aca5f">Your Bazinet account signs you in to Horaire CVM, Bazinet Vault, Aim Trainer and StudyWatch.</p>
         </div>
         <div class="acct-hero card" id="acct-hero"></div>
         <div class="vault-cta card hidden" id="pw-prompt"></div>
@@ -244,12 +245,20 @@
             <p class="ov-prod-status" id="ov-vault-status"></p>
             <a class="primary small ov-prod-go" href="/app" id="ov-vault-go" data-i18n="t.6da00819">Open vault →</a>
           </article>
+          <article class="ov-prod ov-study">
+            <div class="ov-prod-top">
+              <span class="ov-prod-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span>
+              <div class="ov-prod-name"><h4 translate="no">StudyWatch</h4><span class="ov-prod-for" data-i18n="t.45d0f11c">Study without distractions</span></div>
+            </div>
+            <p class="ov-prod-status" data-i18n="t.f35d107f">A free Mac app that closes distractions while you study.</p>
+            <a class="primary small ov-prod-go" href="/studywatch" data-i18n="t.bb16822d">See StudyWatch →</a>
+          </article>
           <article class="ov-prod ov-support">
             <div class="ov-prod-top">
               <span class="ov-prod-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17h.01"/></svg></span>
               <div class="ov-prod-name"><h4 data-i18n="nav.support">Support</h4><span class="ov-prod-for" data-i18n="t.c077fbb8">Help articles and live chat</span></div>
             </div>
-            <p class="ov-prod-status" data-i18n="t.923b4fe8">Questions about either product, billing or your account.</p>
+            <p class="ov-prod-status" data-i18n="t.97548ca5">Questions about a product, billing or your account.</p>
             <a class="ghost small ov-prod-go" href="/support" data-i18n="t.63914269">Get help →</a>
           </article>
         </div>
@@ -287,14 +296,14 @@
           </div>
           <form id="chpw-form" class="panel">
             <label><span data-i18n="t.19dff4da">Current password</span><input id="cp-old" type="password" autocomplete="current-password"/></label>
-            <label><span data-i18n="t.d850ee18">New password</span><input id="cp-new" type="password" autocomplete="new-password" placeholder="At least 10 characters"/></label>
+            <label><span data-i18n="t.d850ee18">New password</span><input id="cp-new" type="password" autocomplete="new-password" placeholder="At least 10 characters" data-i18n-attr="placeholder:t.41addac0"/></label>
             <button class="primary small ac-self-start" type="submit" data-i18n="t.350c355e">Update password</button>
             <p id="cp-error" class="error" role="alert"></p>
           </form>
           <form id="setpw-form" class="panel hidden">
             <p class="hint ac-mt0"><span data-i18n="t.6842ae31">You sign in with Google. Add a password so you can</span> <strong><span data-i18n="t.09706c41">also</span></strong>
               <span data-i18n="t.9817a3aa">sign in with your email and password.</span></p>
-            <label><span data-i18n="t.d850ee18">New password</span><input id="sp-new" type="password" autocomplete="new-password" placeholder="At least 10 characters"/></label>
+            <label><span data-i18n="t.d850ee18">New password</span><input id="sp-new" type="password" autocomplete="new-password" placeholder="At least 10 characters" data-i18n-attr="placeholder:t.41addac0"/></label>
             <button class="primary small ac-self-start" type="submit" data-i18n="t.94408e41">Set password</button>
             <p id="sp-error" class="error" role="alert"></p>
           </form>
